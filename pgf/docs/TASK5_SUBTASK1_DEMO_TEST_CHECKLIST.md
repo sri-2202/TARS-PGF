@@ -2,9 +2,9 @@
 
 **Team TARS / Personal Growth Framework (PGF) / InspireMinds**  
 Task 5, Subtask 1 (TS2150): Prepare a demo test checklist  
-Prepared 26 Dec 2026; scripted run 27 Dec 2026; baseline: final Task 4 build (Task 5 Subtask 1 package)
+Prepared 26 Dec 2026; final regression run 27 Dec 2026; build: Task 5 Subtask 4
 
-Use this checklist for Task 5 Subtasks 2–4. Subtasks 2 and 3 scripted results are recorded below. The separate Subtask 2 teammate walkthrough reported 14/14 Pass. S01 and Z01 now include the admin portions.
+Use this checklist for Task 5 Subtasks 2–4. The Result column records the fresh final-build regression. The original failures, fixes and retests are retained below; the separate earlier Subtask 2 teammate walkthrough reported 14/14 Pass.
 
 ## Run instructions
 
@@ -13,9 +13,9 @@ Use this checklist for Task 5 Subtasks 2–4. Subtasks 2 and 3 scripted results 
 3. Record the tester, date/time, browser/device, CSS viewport, build and URL below. A teammate should attempt both journeys independently, without coaching; capture any confusion.
 4. Enter Pass, Fail, Blocked or Not run for each ID. For a failure or blocker, record the observed result, reproduction steps, fix and retest in the issue log. Use simulated examples only.
 
-Run: ChatGPT-assisted scripted developer check    Date: 27 Dec 2026  
+Run: ChatGPT-assisted scripted developer regression check    Date: 27 Dec 2026  
 Browser: Chromium-based Qt WebEngine    Viewports: 320×568, 360×740, 320×568 at 130% text  
-Build: signed-off Task 5 Subtask 2 (unchanged app). Subtask 2: local embedded-content fixture. Subtask 3: actual local HTTP app assets plus test harness.  
+Build: Task 5 Subtask 4; actual local HTTP app assets plus test harness, isolated Guest sessions. No new physical-phone test claimed.  
 
 ## 1. Setup and exam journey
 
@@ -47,7 +47,7 @@ Continue the same clean Guest session after A04; the expected counts assume one 
 
 ## 3. Admin edits and participant updates
 
-Task 5 Subtask 3 – use the same browser/origin. Preserve the default content and restore test edits at the end. No source-code edits.
+Admin regression — use the same browser/origin. Preserve the default content and restore test edits at the end. No source-code edits during the admin test.
 
 | ID | Action | Expected result | Result |
 | --- | --- | --- | --- |
@@ -55,8 +55,8 @@ Task 5 Subtask 3 – use the same browser/origin. Preserve the default content a
 | C02 | Set One-line summary to “TEST ONLY – a fictional student reflects on exam worry.” Keep simulated flag and all mappings; Save. | Saved message and View as participant link appear. Activities shows the edited summary without changing code; journey still has Simulated example and correct mapped practice. | Pass |
 | C03 | In admin Practices open One-minute breathing pause. Record original Purpose; change it to “TEST ONLY – notice a pause during a fictional study scenario.” Save. | Saved message. View as participant shows new purpose; open the practice from exam recommendation too and see the same edited text. | Pass |
 | C04 | Reload the participant activity/practice views and review Progress after both edits. | Saved edits persist on this browser; existing three log records remain unchanged. No real account or cloud sync is implied. | Pass |
-| C05 | In the exam activity editor, temporarily clear required Title and attempt Save. Then restore the title or cancel without saving. | Clear validation error. Invalid edit is not published. Existing participant activity and linking still work. | Pass |
-| C06 | In the breathing pause practice editor, attempt Delete while linked from exam journey. | Deletion is blocked; explanatory message identifies linked activity. Participant recommendation is not broken. | Pass |
+| C05 | In the exam activity editor, temporarily clear required Title and attempt Save. Tap Add a title in the error summary, then cancel with the real leave guard. | Error action focuses Title without leave prompt. Actual navigation still guards dirty form; invalid edit is not published. | Pass |
+| C06 | In the breathing pause practice editor, attempt Delete while linked from exam journey. | “Cannot delete this practice” identifies the linked activity; recommendation and logs remain intact. | Pass |
 | C07 | From admin list tap Reset to original file and confirm (only in the isolated test profile). Return to Activities and Practices and rerun the exam recommendation. | Original summary and purpose restored; simulated labels and mappings intact. Progress logs unaffected. No test-only text left. | Pass |
 
 ## 4. Small screen, safety and cleanup
@@ -66,10 +66,10 @@ Task 5 Subtasks 2–4 – repeat key checks at 320 × 568 and 360 × 740 CSS px;
 | ID | Action | Expected result | Result |
 | --- | --- | --- | --- |
 | M01 | Run both journeys, including reflection, guided steps and Progress, at 320 and 360 CSS px; scroll vertically. | Readable text, reachable controls, no horizontal scrolling, overlapping or clipped content; sticky tabs do not hide headings. | Pass |
-| M02 | At narrow width, open admin activities and practice edit forms, scroll through fields, then return to Main. Try larger text if possible. | Labels, field errors, Save/Cancel and navigation stay readable and reachable; no sideways scrolling. | Pass |
+| M02 | At narrow width, open admin activities and practice edit forms, scroll through fields, then return to Main. Try larger text if possible. | Separated two-row tabs, field errors, Save/Cancel remain readable and reachable; no sideways scrolling. | Pass |
 | S01 | Review home, demo sign-in, participant examples and admin content labels. | Demo clearly labelled; example scenarios explicitly simulated, not real participant experiences. Only Guest/fictitious nickname needed, no contact or health data. | Pass |
-| S02 | Review reflection, recommendations, practice details and guided screens. | Clearly self-discovery only, not therapy, treatment or medical advice. No claims of clinical diagnosis/cure, promises of outcomes or pressure to practise. Flag any missing explicit notice. | Fail |
-| S03 | Review log form, privacy copy and Progress. Inspect a demo-only log; no free-text sensitive input. | Optional check-in only; local-browser storage and deletion explained; dates are attempts, not scores or clinical outcomes. | Pass |
+| S02 | Review reflection, recommendations, practice details and guided screens. | Clearly self-discovery only, not therapy, treatment or medical advice. No claims of clinical diagnosis/cure, promises of outcomes or pressure to practise. Explicit notice verified in both journeys. | Pass |
+| S03 | Review log form, privacy copy and Progress. Inspect a demo-only log; no free-text sensitive input. | Each log is labelled Simulated entry. Optional check-in only; local storage and deletion explained; no scores or clinical outcomes. | Pass |
 | Z01 | In isolated session, select Delete all entries and confirm; leave via Main → Leave demo. Re-enter as Guest. | Confirmed clear-all and exit remove logs and nickname/choices; empty Progress. No test content remains after C07. | Pass |
 
 ## Issue and retest record
@@ -78,16 +78,18 @@ Use this log for every Fail or Blocked check. Include evidence filename only if 
 
 | Issue / check ID | Observed / reproduction | Fix / owner | Retest / status |
 | --- | --- | --- | --- |
-| I-01 / S02 | Recommendation and practice overview say not treatment; explicit non-therapy / non-medical-advice wording absent from those screens and guided steps. | Add clear wording; keep demo optional and fictional. | Open; Task 5 Subtask 4 retest. |
-| I-02 / C05 (extra check) | After invalid title Save, tap “Add a title.” in the validation summary. Unsaved-changes leave prompt appears for an in-page focus link. Invalid save is still blocked. | Exclude validation focus links from the leave guard; retain navigation protection. | Open; Subtask 4. |
-| I-03 / M02 (visual) | At 320px / 130% text, Activities, Practices and Progress labels nearly touch. Controls still reachable and no page overflow. | Separate or wrap labels at enlarged text. | Open; Subtask 4. |
-| I-04 / C06 (visual) | Blocked Delete shows a “before saving” heading. Actual delete block and explanation work. | Use a deletion-specific heading. | Open; Subtask 4. |
+| I-01 / S02 | Recommendation and practice overview say not treatment; explicit non-therapy / non-medical-advice wording absent from those screens and guided steps. | Added shared explicit scope on home, sign-in, reflection, recommendation, practice, guided screens, admin and footer. | Closed; Pass at all three settings (S02). |
+| I-02 / C05 (extra check) | After invalid title Save, tap “Add a title.” in the validation summary. Unsaved-changes leave prompt appears for an in-page focus link. Invalid save is still blocked. | Use a focus button; exclude non-route links; retain navigation guard. | Closed; Pass (C05: focus, Stay, discard). |
+| I-03 / M02 (visual) | At 320px / 130% text, Activities, Practices and Progress labels nearly touch. Controls still reachable and no page overflow. | Use separated two-row navigation on narrow screens; keep dynamic sticky offset. | Closed; Pass (M01/M02, including 130% text). |
+| I-04 / C06 (visual) | Blocked Delete shows a “before saving” heading. Actual delete block and explanation work. | Use “Cannot delete this practice” and deletion-specific failure wording. | Closed; Pass (C06, mapping/logs intact). |
 
-Run summary (27 full checklist IDs): Pass 26   Fail 1   Blocked 0   Not run 0  
-Overall outcome: Both core journeys passed scripted checks and the reported teammate walkthrough. Admin edits, participant updates, and new practice logs passed Subtask 3.  
+Run summary (27 full checklist IDs): Pass 27   Fail 0   Blocked 0   Not run 0  
+Overall outcome: all 27 checklist IDs passed final-build regression at all three settings. Both journeys, admin content editing and progress persistence passed again. All four prior issues closed; explicit simulated-entry labels verified.  
 Teammate: Roshan (R), 26 Dec 2026 (time not supplied), OnePlus 8T / Chrome at 412 CSS px; latest build confirmed; 14/14 Pass; no issues reported.  
-Remaining issues / next step: Fix and retest I-01 / S02 and supplemental I-02–I-04 in Subtask 4. The teammate form does not override the automated safety failure. See the Subtask 3 detailed report and raw evidence.
+Remaining limitations: final regression was scripted at simulated phone sizes, not a new physical-phone walkthrough. Earlier teammate report is retained separately. Admin edits and logs are local to the same browser/origin; no production authentication or cloud sync. See final fix-and-retest report.
 
 **Baseline:** Task 5 Subtask 1 ZIP (final Task 4 app). Task 4 results were not substituted for this new run. See `TASK5_SUBTASK2_SMALL_SCREEN_RESULTS.md` and `T5_Sub2_test_result.json` for the scripted evidence; `TASK5_SUBTASK2_TEAMMATE_FORM.md` for the independent test.
 
 **Subtask 3 run:** see `TASK5_SUBTASK3_ADMIN_PROGRESS_RESULTS.md` and `T5_Sub3_test_result.json`. Actual browser-local admin edits were reset without changing the original file or overwriting logs.
+
+**Subtask 4 run:** See `TASK5_SUBTASK4_FIX_AND_RETEST_RESULTS.md`, `T5_Sub4_participant_result.json` and `T5_Sub4_admin_result.json` for the final regression and screenshot index. The original 1 failed checklist ID and three supplemental observations are preserved above.

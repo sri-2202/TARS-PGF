@@ -1,0 +1,440 @@
+{
+  "baseline": "TARS_PGF_Task5_Subtask3.zip",
+  "baseline_sha256": "0bb35b559e6be44461b424ad55b8edf17abd1239f4a8d2a3f85816f668f8df1c",
+  "runtime_hashes": {
+    "index.html": {
+      "before": "25decc1a306931b32ad3d3ed02c55a0813a1d0ea3cf96b8113efe1ed055c50dc",
+      "final": "c4edd35f475975301bb24b25a822ac5f53d2b2b7d6781cf95517710f588f4d6b",
+      "changed": true
+    },
+    "style.css": {
+      "before": "a1e116508c1b2475af08db23977f216f707015b0a27339a6ae422d00147d47bb",
+      "final": "d1e82c1389a7709ce90f05cd532963546140eb799ff905a4de1da10d051b5a35",
+      "changed": true
+    },
+    "admin.js": {
+      "before": "0d1d87a169d642841c81af0c6b8a1e84ae70b60191f2d7bef7c6ac63fc01c110",
+      "final": "8cc70be959041cc2b505e160adb727103c78103cd8e9ec79f2dd32a49c7e32dc",
+      "changed": true
+    },
+    "app.js": {
+      "before": "8b21c807ac3e6ebad183b6d2fcbb407738f7a69ded2d45700b97b1a85a2d56e9",
+      "final": "69ead5a35fa7368143872d771bb59efdb4d7df38238371975c2cfa24ed74e35b",
+      "changed": true
+    },
+    "participant.js": {
+      "before": "021c01995f8b95c0887af407ed8e0ee113299918d00dd1ee8c48abd4825565de",
+      "final": "9f1aa9e0219387bd9a350088e24445d0baa2e721818e65fd09536c5378faa2fb",
+      "changed": true
+    },
+    "log.js": {
+      "before": "7002c7bb6400f95f82843fc99869ed2e6ae2265d3344f1b3c1de3804d4b5ea9e",
+      "final": "8773b3a20ddceb817da9dcaf05a71145cbdcb6414069accdf7e698955d3b2033",
+      "changed": true
+    },
+    "content.js": {
+      "before": "d6d5e6b7479c90c80a534ec2111ada4a76fe6196bf1dd500bad4ee4184b756ca",
+      "final": "d6d5e6b7479c90c80a534ec2111ada4a76fe6196bf1dd500bad4ee4184b756ca",
+      "changed": false
+    },
+    "check.html": {
+      "before": "4f83a2596d9bb162f520186c562c17f79184c58b1306e36b24c322738df4bce8",
+      "final": "4f83a2596d9bb162f520186c562c17f79184c58b1306e36b24c322738df4bce8",
+      "changed": false
+    },
+    "data/content.json": {
+      "before": "aa1b98d649993bbff7db4ef42183dd896533306b0e10fd6d2c1c394351a593f0",
+      "final": "aa1b98d649993bbff7db4ef42183dd896533306b0e10fd6d2c1c394351a593f0",
+      "changed": false
+    }
+  },
+  "suites": {
+    "participant": {
+      "cases": 57,
+      "passed": 57,
+      "assertions": 753,
+      "layout_measurements": 183,
+      "javascript_errors": 0
+    },
+    "admin": {
+      "cases": 39,
+      "passed": 39,
+      "assertions": 723,
+      "layout_measurements": 108,
+      "javascript_errors": 0
+    }
+  },
+  "checklist": {
+    "ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "B01",
+      "B02",
+      "B03",
+      "B04",
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "M01",
+      "M02",
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "S01",
+      "S02",
+      "S03",
+      "U01",
+      "Z01"
+    ],
+    "Pass": 27,
+    "Fail": 0,
+    "Blocked": 0,
+    "Not run": 0
+  },
+  "screenshots": [
+    {
+      "name": "TARS_T5_Sub4_A_01_progress_before_admin_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "565a11e6d8c92dc9fed06f0684e33bf47be89dccce2b306ca6477344ee0b87a3"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_02_activity_original_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "bc223069a0fbd9b008db989195c20cb19ceb7082be1b565624347489c6ce844c"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_03_activity_edit_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "48b1b661f3f07b630014ab67b80211ccb705264ff0c313eba263232bd66061b6"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_04_activity_saved_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "34eecf6c34dca2a93e9c9727efdc5d9287071f951f85e9ee975f6f6ba52d008b"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_05_activity_participant_updated_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "82d58ab9ea2d4e6b1b7e6b9bd0f23bb9ebb7c629ca8322898580f60199ca8691"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_06_exam_matching_practice_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "07aa4483e46dad496d33a2aee543d3168dd9ec7e8e884429956b605310495d04"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_06_practice_edit_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "f251719c9044260849c6589c61d8d68ae0cb8f927e984c235d9d9ec5040e4739"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_07_exam_edited_purpose_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "57a3accab7d24e8e9dd05b063d1a112e49164e268d57cac7a26952503558e10b"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_07_practice_saved_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "37cf46933c457deddd3c13bbb329912c13b6986e8c02867155182967e3a2b27e"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_08_exam_logged_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "5c443cc703b2322392088d278593b7e40f0ac8dabc7467ea0b22465dd1b38ec7"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_08_practice_participant_updated_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "d0ddc89208a8ff5eef87c58971512df5957dcddc749cfec95e6d46c0d90dfbf7"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_09_phone_matching_practice_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "d1b918eff568d95e1c9fd3365c3c364d03c25cedb9f9bc8d090943c6dc5271cc"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_10_phone_logged_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "dec27bf6535008e42c80d5900d629ff73c9a97f372db83f7856e24e3c8846108"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_11_progress_five_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "c283df39a8870f7833d15886443d9541e388bc483120c00c51b857e61ec48470"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_12_progress_reload_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "c283df39a8870f7833d15886443d9541e388bc483120c00c51b857e61ec48470"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_13_required_title_error_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "61e793a778cc14f168123b9ea5152efc184d66fdca9aaab3a0859e361ba48d97"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_14_real_leave_guard_retained_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "dab2bdb43b176c75eca1d41f49a815b86e03f1567983655350f6df381ea406c0"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_14_validation_title_focused_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "e2e920e316e0fcc97481dcbac72119f56fea6b98eda07c39a9805b867ba75d45"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_15_linked_practice_delete_blocked_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "8ca23da1d64afba707511268cf2ad124f83f25c88277f0986a6eb96d52773f3c"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_16_admin_reset_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "a8c7778a0e20280ea2f0e1f20948d492615d78edcf8b05c5152cac7e3a1bc784"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_17_progress_after_reset_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "c283df39a8870f7833d15886443d9541e388bc483120c00c51b857e61ec48470"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_18_cleanup_empty_progress_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "a13ed3a8e40126a6ac2b8951a1d8a8991cacb7ae0ea5f826a06acd93e6dc3c17"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_19_activity_form_large_text_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "34f8ff779658ce8b98967285ddb31753020060e7d5f152cecf5388eee48a31df"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_20_practice_form_large_text_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "530988f6051aa449ed11edfc84ca2452fcc0ebb91c66650be8a24661af914f7e"
+    },
+    {
+      "name": "TARS_T5_Sub4_A_21_nav_large_text_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "bb6b9751bbb890d32d507e08c1221588652f9f488120c9043eff96528d2f65ea"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_00_home_scope_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "e8e3a583d9cb25d0a0fb2aa5d134bd185452db917105383c9d89e387397d4ad1"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_00_signin_scope_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "5f778090c00dc18c4db098e9e28dfae377618c6ad7cae3d9cc0c3041c9da9c24"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_01_exam_simulated_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "992fc64ae14fd3d0af3c7428e4cd935623a97bbf9101cf19472bfc94190ea0f9"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_02_exam_reflection_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "c6fcb5eb3cb93024c4a16ace141565e468e76262b3b962898ce5d9a01b31dae1"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_03_exam_guided_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "2bf184623b379e529d8369f3d79fcfdb6cfe02822458cb754f345819689cd2b0"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_03_exam_suggestion_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "07aa4483e46dad496d33a2aee543d3168dd9ec7e8e884429956b605310495d04"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_04_exam_logged_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "a12f01e0237f78095222474b812efa55fba7cab30b84d6c1544628e75cee3d8e"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_05_phone_simulated_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "2b48fdd13abfae6ae14be41e01c8c9b912eab8e135302c9b1224293fe063b360"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_06_phone_reflection_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "2238aaf7cf43e3e943015263cf0c30ceae38adc4d040df3813a9f8fcde5c45a1"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_07_phone_guided_320.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "b476cc19eabc4402386d11d59858353c7c8eefc5a1c29d1696e9a3741bbd4d4e"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_07_phone_suggestion_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "d1b918eff568d95e1c9fd3365c3c364d03c25cedb9f9bc8d090943c6dc5271cc"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_08_phone_logged_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "53db5332534f78470b3783de2e1c99b5983e82cc314672dd86357539b7258fb1"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_09_progress_320_today.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "67d540c30c760e4265bd4b0259967abf7b6695a5082eac0e3b30a6b69e7ccf92"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_10_progress_320_yesterday.png",
+      "dimensions": [
+        320,
+        568
+      ],
+      "sha256": "7c83c22364b0444eafac7d0ae6bf2a921cfcd5c3db41b7771e2ea3930e4d4d47"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_11_progress_reload_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "1bd85ec18c7e56f36e06bb4620a77779eee136a976351bda9167782eaeba6c79"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_12_safety_notice_fixed_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "07aa4483e46dad496d33a2aee543d3168dd9ec7e8e884429956b605310495d04"
+    },
+    {
+      "name": "TARS_T5_Sub4_P_13_practice_scope_360.png",
+      "dimensions": [
+        360,
+        740
+      ],
+      "sha256": "62591ea5b067589b8be5ee31e6551d588c2d7f58c36d86cf5ad493157f20d6f2"
+    }
+  ]
+}

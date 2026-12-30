@@ -10,7 +10,7 @@ let ADMIN = { content: null, source: null, flash: "", flashLink: "", dirty: fals
 // Unsaved-changes guard: if a form has been changed, tapping a link asks first.
 document.addEventListener("click", e => {
   const link = e.target.closest("a[href^='#']");
-  if (!link || !ADMIN.dirty || !document.getElementById("form")) return;
+  if (!link || link.matches("[data-jump], .skip-link") || !ADMIN.dirty || !document.getElementById("form")) return;
   e.preventDefault();
   const bar = document.getElementById("leave-bar");
   bar.hidden = false;
@@ -75,7 +75,8 @@ function adminList(tab) {
         <span class="menu-desc">${aEsc(p.ifThen)}</span></a>`;
   return `
     <h1>Edit content</h1>
-    <p class="lead">Add and edit the activities and practices participants see.</p>
+    <p class="lead">Add and edit the demo activities and practices participants see.</p>
+    <p class="demo-scope">${DEMO_SCOPE} Use simulated examples and fictional names only. Do not enter real personal or sensitive data.</p>
     ${flash ? `<div class="flash" role="status"><p style="margin:0">${aEsc(flash)}</p>${flashLink ? `<a class="btn btn-secondary" style="margin-top:8px" href="${flashLink}">View as participant →</a>` : ""}</div>` : ""}
     <div class="seg" role="tablist" aria-label="Content type">
       <a href="#/admin/activities" role="tab" aria-selected="${tab === "activities"}">Activities (${c.activities.length})</a>
@@ -137,6 +138,7 @@ function formTop(title, isNew) {
   return `
     <a class="back" href="#/admin/${title === "activity" ? "activities" : "practices"}">← All ${title === "activity" ? "activities" : "practices"}</a>
     <h1>${isNew ? "Add" : "Edit"} ${title}</h1>
+    <p class="demo-scope">Demo content only. Use fictional names and simulated examples, not real personal or sensitive data. ${DEMO_SCOPE}</p>
     <div class="form-errors" id="form-errors" tabindex="-1" hidden></div>
     <div class="leave-bar" id="leave-bar" role="alertdialog" aria-label="Unsaved changes" hidden>
       <p style="margin:0 0 8px"><strong>You have unsaved changes.</strong> Leave without saving?</p>
@@ -353,21 +355,24 @@ function checkPractice(p) {
 }
 
 // ---------- Form behaviour ----------
-function showErrors(box, errs, extra = []) {
+function showErrors(box, errs, extra = [], heading = "") {
   box.querySelectorAll(".field-error").forEach(el => { el.textContent = ""; });
-  box.querySelectorAll(".input.invalid").forEach(el => el.classList.remove("invalid"));
+  box.querySelectorAll(".input.invalid").forEach(el => { el.classList.remove("invalid"); el.removeAttribute("aria-invalid"); el.removeAttribute("aria-describedby"); });
   const sum = box.querySelector("#form-errors");
   if (!errs.length && !extra.length) { sum.hidden = true; return; }
   errs.forEach(([fid, msg]) => {
     const m = box.querySelector(`#${fid}-err`); if (m) m.textContent = msg;
-    const inp = box.querySelector(`#${fid}`); if (inp) { inp.classList.add("invalid"); inp.setAttribute("aria-describedby", `${fid}-err`); }
+    const inp = box.querySelector(`#${fid}`); if (inp) { inp.classList.add("invalid"); inp.setAttribute("aria-invalid", "true"); inp.setAttribute("aria-describedby", `${fid}-err`); }
   });
   const n = errs.length + extra.length;
-  sum.innerHTML = `<p><strong>Please fix ${n} thing${n > 1 ? "s" : ""} before saving:</strong></p><ul class="steps">${
-    errs.map(([fid, msg]) => `<li><a href="#" data-jump="${fid}">${aEsc(msg)}</a></li>`).join("")}${extra.map(m => `<li>${aEsc(m)}</li>`).join("")}</ul>`;
+  sum.innerHTML = `<p><strong>${aEsc(heading || `Please fix ${n} thing${n > 1 ? "s" : ""} before saving:`)}</strong></p><ul class="steps">${
+    errs.map(([fid, msg]) => `<li><button type="button" class="error-jump" data-jump="${fid}">${aEsc(msg)}</button></li>`).join("")}${extra.map(m => `<li>${aEsc(m)}</li>`).join("")}</ul>`;
   sum.hidden = false;
   sum.querySelectorAll("[data-jump]").forEach(a => a.addEventListener("click", ev => {
-    ev.preventDefault(); const t = box.querySelector(`#${a.dataset.jump}`) || box.querySelector(`[data-field="${a.dataset.jump}"] input`); if (t) t.focus();
+    ev.preventDefault();
+    const target = box.querySelector(`#${a.dataset.jump}`);
+    const t = target && target.matches("input, select, textarea") ? target : box.querySelector(`[data-field="${a.dataset.jump}"] input`);
+    if (t) { t.scrollIntoView({ block: "center" }); t.focus({ preventScroll: true }); }
   }));
   sum.focus();
 }
@@ -442,7 +447,7 @@ function wireForm(kind, id, box) {
     if (kind === "practice") {
       const users = c.activities.filter(a => a.matchingPracticeIds.includes(id)
         || ((a.choicePoint && a.choicePoint.options) || []).some(o => o.practiceId === id)).map(a => a.title);
-      if (users.length) return showErrors(box, [], [`This practice is the matching practice for: ${users.join(", ")}. Change those activities first.`]);
+      if (users.length) return showErrors(box, [], [`This practice is the matching practice for: ${users.join(", ")}. Change those activities first.`], "Cannot delete this practice.");
     }
     if (del.dataset.sure !== "1") {
       del.dataset.sure = "1"; del.textContent = "Tap again to delete";
@@ -452,7 +457,7 @@ function wireForm(kind, id, box) {
     const next = JSON.parse(JSON.stringify(c));
     const nl = kind === "activity" ? next.activities : next.practices;
     nl.splice(nl.findIndex(x => x.id === id), 1);
-    try { saveContent(next); } catch (e) { return showErrors(box, [], ["This browser blocked saving."]); }
+    try { saveContent(next); } catch (e) { return showErrors(box, [], ["This browser blocked the deletion."], "Could not delete this item."); }
     ADMIN.content = next; ADMIN.source = "saved"; ADMIN.dirty = false; ADMIN.flash = "Deleted.";
     location.hash = `#/admin/${kind === "activity" ? "activities" : "practices"}`;
   });

@@ -12,7 +12,7 @@ function activitiesScreen() {
 }
 function practicesScreen() {
   return `<p class="step-tag">Apply</p><h1>Practices</h1>
-    <p class="lead">Small, optional things to try in daily life. They are self-discovery activities, not treatment.</p><div id="pv"><p>Loading…</p></div>`;
+    <p class="lead">Explore optional example practices. ${DEMO_SCOPE}</p><div id="pv"><p>Loading…</p></div>`;
 }
 function activityDetailScreen() { return `<div id="pv"><p>Loading…</p></div>`; }
 function practiceDetailScreen() { return `<div id="pv"><p>Loading…</p></div>`; }
@@ -41,12 +41,12 @@ function activityList(c) {
   const card = a => `<a class="menu-item${a.journeyTitle ? " journey" : ""}" href="#/activity/${encodeURIComponent(a.id)}">
       <span class="menu-title">${pEsc(a.journeyTitle || a.title)}</span>
       ${a.journeyTitle ? `<span class="journey-activity">${pEsc(a.title)}</span>` : ""}
-      <span class="menu-desc">${pEsc(a.journeyTitle ? (a.type === "story" ? "Story" : a.type === "experiment" ? "Experiment" : ACTIVITY_TYPES[a.type]) : ACTIVITY_TYPES[a.type] || a.type)} · ${pEsc(a.minutes)} min${a.simulated && !a.journeyTitle ? " · Simulated example" : ""}</span>
+      <span class="menu-desc">${pEsc(a.journeyTitle ? (a.type === "story" ? "Story" : a.type === "experiment" ? "Experiment" : ACTIVITY_TYPES[a.type]) : ACTIVITY_TYPES[a.type] || a.type)} · ${pEsc(a.minutes)} min${a.simulated ? " · Simulated example" : ""}</span>
       <span class="menu-desc">${pEsc(a.summary)}</span>
     </a>`;
   return `
     ${journeys.length ? `<section aria-labelledby="journey-heading"><h2 id="journey-heading" style="margin-top:0">Example journeys</h2>
-      <p class="note">Made-up scenarios, not real participants. Choose, reflect, try a practice, then log it if you wish.</p>
+      <p class="note">Made-up scenarios and fictional names, not real participants. Choose, reflect, try a practice, then log a simulated attempt if you wish.</p>
       <div class="menu" id="journey-list">${journeys.map(card).join("")}</div></section>` : ""}
     ${others.length ? `${journeys.length ? "<h2>More activities</h2>" : ""}<div class="menu">${others.map(card).join("")}</div>` : ""}`;
 }
@@ -127,7 +127,8 @@ function wireChoice(box, c, a) {
       <div class="reflect" id="reflect" aria-labelledby="reflect-h">
         <h3 id="reflect-h" style="margin-top:0">Reflect on your choice</h3>
         <ul class="steps">${reflectionFor(cp, o).map(q => `<li>${pEsc(q)}</li>`).join("")}</ul>
-        <p class="note" style="margin-bottom:0">Take a moment with these. There are no right answers, and nothing you think here is saved.</p>
+        <p class="note">Take a moment with these fictional prompts. There are no right answers, and nothing you think here is saved.</p>
+        <p class="demo-scope" style="margin-bottom:0">${DEMO_SCOPE}</p>
       </div>
       <button type="button" class="btn" id="to-practice">I've thought about it. Show me a practice</button>
       <button type="button" class="btn btn-secondary" id="again">Try another choice</button>`;
@@ -205,7 +206,7 @@ function showEnding(box, c, a, choiceTags, lead = "", chosen = null) {
     ${chosen ? `<p class="note" style="margin-top:0">Because you chose "${pEsc(chosen.text)}"${chosen.outcome ? ` (${pEsc(chosen.outcome)})` : ""}.</p>` : ""}
     <div class="menu" id="main-practice">${main.map(p => card(p, mapped ? "mapped" : "")).join("")}</div>
     ${mapped && rest.length ? `<details class="more"><summary>More practices to explore (${rest.length})</summary><div class="menu">${rest.map(p => card(p)).join("")}</div></details>` : ""}
-    <p class="note">Try the practice if you want to. After trying it, you can log it in Progress. Practices are optional self-discovery activities, not treatment.</p>
+    <p class="note">Try the practice if you want to, then log a simulated attempt in Progress. ${DEMO_SCOPE}</p>
     ${chosen ? `<button type="button" class="btn btn-secondary" id="again2">Try another choice</button>` : ""}
     <a class="btn btn-secondary" href="#/activities">Not now – back to activities</a>`;
   end.hidden = false;
@@ -226,17 +227,18 @@ function drawPractice(box, c, id) {
     <a class="back" href="#/practices">← All practices</a>
     ${fromChoice ? `<div class="from-choice"><p style="margin:0">Suggested because you chose <strong>"${pEsc(lo.text)}"</strong>${lo.outcome ? ` (${pEsc(lo.outcome)})` : ""} in <em>${pEsc(la.title)}</em>.</p>
       <a href="#/activity/${encodeURIComponent(la.id)}">Back to that activity</a></div>` : ""}
-    <p class="badges"><span class="badge badge-prac">Practice</span></p>
+    <p class="badges"><span class="badge badge-prac">Example practice</span></p>
     <h1>${pEsc(p.name)}</h1>
     <p class="lead">${pEsc(p.purpose)}</p>
     <p class="note">About ${pEsc(p.minutes)} min · ${p.steps.length} steps · Optional, stop any time</p>
+    <p class="demo-scope">${DEMO_SCOPE}</p>
     <button type="button" class="btn" id="start-practice">Start practice</button>
     <p><strong>When to use it:</strong> ${pEsc(p.whenToUse)}</p>
     <section class="card plan"><p class="label" style="margin:0 0 4px">Your if-then plan</p><p style="margin:0">${pEsc(p.ifThen)}</p></section>
     <section class="card"><h2 style="margin-top:0">Steps</h2><ol class="steps">${p.steps.map(s => `<li>${pEsc(s)}</li>`).join("")}</ol>
       <p class="note" style="margin-bottom:0">Linked to: ${p.forOutcomeTags.map(t => tagChip(c, t)).join("")}</p></section>
     <section class="card" id="log-box"></section>
-    <p class="note">This is an optional self-discovery activity, not treatment. If things feel hard to manage, you can call Tele-MANAS on 14416 (free, 24×7).</p>
+    <p class="note">If things feel hard to manage, you can call Tele-MANAS on 14416 (free, 24×7).</p>
     ${usedBy.length ? `<h2>Suggested after these activities</h2><div class="menu">${usedBy.map(a => `<a class="menu-item" href="#/activity/${encodeURIComponent(a.id)}"><span class="menu-title">${pEsc(a.title)}</span><span class="menu-desc">${pEsc(ACTIVITY_TYPES[a.type] || a.type)}</span></a>`).join("")}</div>` : ""}
     <a class="btn btn-secondary" href="#/practices">Back to practices</a>`;
   box.querySelector("#start-practice").addEventListener("click", () => runPractice(box, c, p));
@@ -251,7 +253,7 @@ function runPractice(box, c, p) {
   const total = p.steps.length, skipped = new Set();
   let i = 0;
   const show = html => {
-    box.innerHTML = `<div id="run">${html}</div>`;
+    box.innerHTML = `<div id="run"><p class="demo-scope">${DEMO_SCOPE}</p>${html}</div>`;
     window.scrollTo(0, 0);
     box.querySelector("h1").focus({ preventScroll: true });
   };

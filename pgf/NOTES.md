@@ -874,3 +874,18 @@ Both simulated participant journeys were completed in a Chromium-based Qt WebEng
 **Evidence:** `docs/TASK5_SUBTASK3_ADMIN_PROGRESS_RESULTS.md`, raw `docs/T5_Sub3_test_result.json`, scripted test and HTTP harness under docs. 23 browser-rendered screenshots in the separate evidence ZIP.
 
 **Done-when:** admin edits appeared in the participant flow and both logged practices updated Progress as expected. Subtask 3 acceptance met. Proceed to final fixes and retest.
+
+### Subtask 4: Fix blockers and repeat failed checks (TS2153)
+
+**Final regression date:** 27 Dec 2026. **Baseline:** Task 5 Subtask 3.
+
+Implemented the four recorded fixes: explicit self-discovery / non-therapy / non-medical-advice scope (I-01), validation focus button that does not activate the real unsaved-change guard (I-02), separated two-row tabs on narrow screens (I-03), deletion-specific heading (I-04). Added clear fictional-name / example notices and a Simulated entry label to the log form, confirmation and every Progress row. The demo does not measure clinical outcomes. Default journey content and mappings remain byte-identical; existing browser-storage schema and progress history are preserved.
+
+- Fresh final developer regression in Qt WebEngine over local HTTP at 320×568, 360×740 and 320×568 at 130% text. Actual UI, synthetic Guest attempts only, full reloads, no real participant data.
+- **27/27 checklist IDs Pass; 96/96 case executions; 1,476 passing assertions; 291/291 layout measurements; 336 admin control hit-tests; no captured app JS errors or measured horizontal overflow.**
+- Both journeys (including alternatives, decline, guided completion, stop, all-skipped), repeat logs, single and clear-all deletion confirmations, persistence and demo exit passed. Admin edits visible in participant flow, and Progress 3→4→5 with earlier records intact. Invalid save / linked deletion blocked, fixed error jump, real leave guard, and content reset passed. All four issues closed.
+- Team-reported physical-phone walkthrough from Subtask 2: 14/14 Pass, preserved; no new physical-phone test of final revision claimed. Remaining limits: browser-local demo, not secured admin / real accounts, no cross-device sync, validation on Save, outcome tag order may normalize on admin save without changing memberships. Qt responsive tests not comprehensive device/accessibility certification.
+
+**Final evidence:** `docs/TASK5_SUBTASK4_FIX_AND_RETEST_RESULTS.md`, final updated checklist Markdown/Word, raw final participant and admin results and verification JSON; 42 screenshots in separate ZIP. `README.md` includes run and demo instructions. Temporary fictional edits and practice logs were removed via demo controls in regression. No TEST ONLY text in shipped runtime files.
+
+**Done when:** technical fixes complete and relevant checks passed again. All four Task 5 subtasks now have documented evidence. Final prototype ready for team review and demo.
