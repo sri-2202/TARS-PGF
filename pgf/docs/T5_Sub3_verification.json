@@ -1,0 +1,48 @@
+{
+  "baseline": "TARS_PGF_Task5_Subtask2.zip (signed-off revision)",
+  "runtime_file_hashes": {
+    "pgf/index.html": {
+      "sha256": "25decc1a306931b32ad3d3ed02c55a0813a1d0ea3cf96b8113efe1ed055c50dc",
+      "unchanged": true
+    },
+    "pgf/style.css": {
+      "sha256": "a1e116508c1b2475af08db23977f216f707015b0a27339a6ae422d00147d47bb",
+      "unchanged": true
+    },
+    "pgf/content.js": {
+      "sha256": "d6d5e6b7479c90c80a534ec2111ada4a76fe6196bf1dd500bad4ee4184b756ca",
+      "unchanged": true
+    },
+    "pgf/admin.js": {
+      "sha256": "0d1d87a169d642841c81af0c6b8a1e84ae70b60191f2d7bef7c6ac63fc01c110",
+      "unchanged": true
+    },
+    "pgf/participant.js": {
+      "sha256": "021c01995f8b95c0887af407ed8e0ee113299918d00dd1ee8c48abd4825565de",
+      "unchanged": true
+    },
+    "pgf/log.js": {
+      "sha256": "7002c7bb6400f95f82843fc99869ed2e6ae2265d3344f1b3c1de3804d4b5ea9e",
+      "unchanged": true
+    },
+    "pgf/app.js": {
+      "sha256": "8b21c807ac3e6ebad183b6d2fcbb407738f7a69ded2d45700b97b1a85a2d56e9",
+      "unchanged": true
+    },
+    "pgf/check.html": {
+      "sha256": "4f83a2596d9bb162f520186c562c17f79184c58b1306e36b24c322738df4bce8",
+      "unchanged": true
+    },
+    "pgf/data/content.json": {
+      "sha256": "aa1b98d649993bbff7db4ef42183dd896533306b0e10fd6d2c1c394351a593f0",
+      "unchanged": true
+    }
+  },
+  "scripted_cases": 39,
+  "scripted_assertions": 705,
+  "layout_measurements": 108,
+  "checklist_summary": {
+    "Pass": 26,
+    "Fail": 1
+  }
+}

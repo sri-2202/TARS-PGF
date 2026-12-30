@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Content check · Personal Growth Framework</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .ok  { border-left: 5px solid var(--accent); }
+    .bad { border-left: 5px solid #b3261e; }
+    .result { font-size: 1.15rem; font-weight: 700; margin: 0; }
+    .ok .result { color: var(--accent); }
+    .bad .result { color: #b3261e; }
+    .kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 8px 0 0; }
+    .kv dt { color: var(--muted); }
+    .kv dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+    .tag { display: inline-block; background: #eef3f9; color: var(--brand); border-radius: 999px; padding: 1px 10px; margin: 2px 4px 2px 0; font-size: 0.9rem; font-weight: 600; }
+    .opt { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; margin: 6px 0; }
+    .opt p { margin: 2px 0; }
+    code { font-size: 0.9em; }
+    .map { width: 100%; border-collapse: collapse; font-size: 0.95rem; background: #fff; }
+    .map th, .map td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+    .map th { background: #eef3f9; }
+    @media (max-width: 600px) {
+      .map thead { display: none; }
+      .map tr { display: block; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 10px; padding: 6px 8px; background: #fff; }
+      .map td { display: block; border: 0; padding: 2px 0; }
+      .map td:nth-child(1)::before { content: "Activity: "; color: var(--muted); }
+      .map td:nth-child(2)::before { content: "Choice: "; color: var(--muted); }
+      .map td:nth-child(3)::before { content: "Outcome: "; color: var(--muted); }
+      .map td:nth-child(4)::before { content: "Practice: "; color: var(--muted); }
+      .map td:empty { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="app-header">
+    <a href="index.html" class="app-title">Personal Growth Framework</a>
+    <span class="app-tag">Team tool · Content check</span>
+  </header>
+  <main class="screen" id="out"><p>Loading data/content.json…</p></main>
+  <script src="content.js"></script>
+  <script>
+  {
+    const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+    const out = document.getElementById("out");
+    loadContent()
+      .then(({ content: c, source }) => {
+        const errors = validateContent(c);
+        const tag = id => { const t = c.outcomeTags.find(x => x.id === id); return `<span class="tag">${esc(t ? t.label : id)}</span>`; };
+        const prac = id => (c.practices.find(p => p.id === id) || {}).name || id;
+        let html = `
+          <h1>Content check</h1>
+          <p class="lead">Checks ${source === "saved" ? "the content saved on this device by the admin screen" : "<code>data/content.json</code>"} against the format in FORMAT.md.</p>
+          <section class="card ${errors.length ? "bad" : "ok"}">
+            <p class="result">${errors.length ? `✗ ${errors.length} problem${errors.length > 1 ? "s" : ""} found` : "✓ Format check passed"}</p>
+            ${errors.length ? `<ul class="steps">${errors.map(e => `<li>${esc(e)}</li>`).join("")}</ul>` : ""}
+            <dl class="kv">
+              <dt>Format version</dt><dd>${esc(c.formatVersion)}</dd>
+              <dt>Last updated</dt><dd>${esc(c.updatedAt)}</dd>
+              <dt>Activities</dt><dd>${c.activities.length}</dd>
+              <dt>Practices</dt><dd>${c.practices.length}</dd>
+              <dt>Outcome tags</dt><dd>${c.outcomeTags.length}</dd>
+            </dl>
+          </section>`;
+
+        const rows = [];
+        c.activities.forEach(a => ((a.choicePoint && a.choicePoint.options) || []).forEach(o => rows.push(
+          `<tr><td>${esc(a.title)}</td><td>${esc(o.text)}</td><td>${esc(o.outcome || "")}</td><td><strong>${esc(o.practiceId ? prac(o.practiceId) : "Activity default: " + a.matchingPracticeIds.map(prac).join(", "))}</strong></td></tr>`)));
+        html += `
+          <h2>Outcome → practice map</h2>
+          <p class="note" style="margin-top:0">Each choice and the practice it leads to. Change these on the admin screen ("Practice for this choice").</p>
+          <div class="map-wrap"><table class="map"><thead><tr><th>Activity</th><th>Choice</th><th>Outcome</th><th>Practice</th></tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+
+        c.activities.forEach(a => {
+          html += `
+          <h2>Activity: ${esc(a.title)}</h2>
+          <section class="card">
+            <dl class="kv">
+              ${a.journeyTitle ? `<dt>Example journey</dt><dd>${esc(a.journeyTitle)}</dd>` : ""}
+              <dt>Type</dt><dd>${esc(ACTIVITY_TYPES[a.type] || a.type)}</dd>
+              <dt>Simulated</dt><dd>${a.simulated ? "Yes, labelled in the text" : "No"}</dd>
+              <dt>Area</dt><dd>${esc(a.area)} · ${esc(a.minutes)} min</dd>
+            </dl>
+            <p>${a.content.map(esc).join("</p><p>")}</p>
+            ${a.choicePoint ? `
+              <p><strong>Choice point:</strong> ${esc(a.choicePoint.prompt)}</p>
+              ${a.choicePoint.options.map(o => `<div class="opt"><p><strong>${esc(o.text)}</strong></p><p class="note">${esc(o.feedback)}</p>${o.outcomeTags.map(tag).join("")}<p><strong>Reflection:</strong></p><ul class="steps">${(o.reflectionQuestions?.length ? o.reflectionQuestions : a.choicePoint.reflectionQuestions || []).map(q => `<li>${esc(q)}</li>`).join("")}</ul><p><strong>Practice:</strong> ${esc(o.practiceId ? prac(o.practiceId) : a.matchingPracticeIds.map(prac).join(", "))}</p></div>`).join("")}
+              ` : ""}
+            <p><strong>Outcome tags:</strong><br>${a.outcomeTags.map(tag).join("")}</p>
+            <p style="margin-bottom:0"><strong>Matching practice:</strong> ${a.matchingPracticeIds.map(id => esc(prac(id))).join(", ")}</p>
+          </section>`;
+        });
+
+        c.practices.forEach(p => {
+          html += `
+          <h2>Practice: ${esc(p.name)}</h2>
+          <section class="card">
+            <p><strong>Purpose:</strong> ${esc(p.purpose)} (about ${esc(p.minutes)} min)</p>
+            <p><strong>When to use:</strong> ${esc(p.whenToUse)}</p>
+            <p><strong>If-then plan:</strong> ${esc(p.ifThen)}</p>
+            <ol class="steps">${p.steps.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+            <p><strong>Helps with:</strong><br>${p.forOutcomeTags.map(tag).join("")}</p>
+            <p style="margin-bottom:0"><strong>Optional check-in:</strong> ${esc(p.logPrompt.question)} (${p.logPrompt.options.map(esc).join(" / ")})${p.logPrompt.followUp ? `<br><span class="note">${esc(p.logPrompt.followUp)}</span>` : ""}</p>
+          </section>`;
+        });
+
+        out.innerHTML = html + `<a class="btn btn-secondary" href="index.html">Back to the app</a>`;
+      })
+      .catch(() => {
+        out.innerHTML = `<h1>Content check</h1><section class="card bad"><p class="result">✗ Could not read data/content.json</p><p>Open the app through a local server or hosted link, not by double-clicking the file.</p></section>`;
+      });
+  }
+  </script>
+</body>
+</html>

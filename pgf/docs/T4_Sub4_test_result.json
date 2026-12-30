@@ -1,0 +1,27 @@
+{
+  "status": "DONE",
+  "result": {
+    "count": 775,
+    "settings": [
+      "320 \u00d7 568",
+      "360 \u00d7 740",
+      "320 \u00d7 568 at 130% text"
+    ],
+    "last": [
+      "360x740 @ 100% | recovered empty no document horizontal scrolling",
+      "360x740 @ 100% | recovered empty controls within viewport horizontally",
+      "360x740 @ 100% | recovered empty 44px targets",
+      "360x740 @ 100% | recovered empty no clipped control or card text",
+      "360x740 @ 100% | recovered empty text \u226514px",
+      "360x740 @ 100% | browse after clearing reachable after vertical scrolling",
+      "360x740 @ 100% | practice after clearing reachable after vertical scrolling",
+      "360x740 @ 100% | save test log for leave demo reachable after vertical scrolling",
+      "360x740 @ 100% | nav /profile reachable after vertical scrolling",
+      "360x740 @ 100% | profile shows entry count",
+      "360x740 @ 100% | first leave confirmation reachable after vertical scrolling",
+      "360x740 @ 100% | leave did not clear on first tap",
+      "360x740 @ 100% | confirm leave reachable after vertical scrolling",
+      "360x740 @ 100% | leave demo erased logs and session"
+    ]
+  }
+}

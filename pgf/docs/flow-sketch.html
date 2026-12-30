@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Choice-to-practice flow sketch</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f7f7f4; color: #1b1f24; font: 17px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .page { width: 1000px; padding: 36px 40px 40px; }
+  h1 { font-size: 30px; margin: 0 0 4px; color: #1f3a5f; }
+  .sub { color: #4a5360; margin: 0 0 24px; }
+  .row { display: flex; justify-content: center; }
+  .box { background: #fff; border: 2px solid #1f3a5f; border-radius: 12px; padding: 12px 16px; text-align: center; }
+  .box .n { display: inline-block; background: #1f3a5f; color: #fff; border-radius: 999px; font-size: 13px; font-weight: 700; padding: 1px 9px; margin-bottom: 4px; }
+  .box b { display: block; font-size: 18px; }
+  .box small { display: block; color: #4a5360; font-size: 15px; margin-top: 2px; }
+  .step { width: 560px; }
+  .arrow { text-align: center; color: #1f3a5f; font-size: 26px; line-height: 1; margin: 6px 0; }
+  .fan { position: relative; height: 34px; margin: 4px 0 6px; }
+  .fan svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .col { display: flex; flex-direction: column; align-items: stretch; }
+  .opt  { border-color: #b26a00; background: #fff6e5; }
+  .opt .n { background: #b26a00; }
+  .out  { border-style: dashed; }
+  .refl { border-color: #4b2a87; background: #f4effc; text-align: left; }
+  .refl .n { background: #4b2a87; }
+  .refl ul { margin: 4px 0 0; padding-left: 18px; font-size: 15px; }
+  .prac { border-color: #2e7d5b; background: #e5f3ec; }
+  .prac .n { background: #2e7d5b; }
+  .col .arrow { margin: 4px 0; }
+  .end { width: 760px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 10px 18px; margin: 26px 0 0; font-size: 15px; color: #4a5360; }
+  .legend span::before { content: ""; display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-right: 6px; vertical-align: -2px; border: 2px solid var(--c); background: var(--b); }
+  .second { margin-top: 28px; border-top: 2px dashed #c9cdc6; padding-top: 20px; }
+  .second h2 { font-size: 21px; margin: 0 0 12px; color: #1f3a5f; }
+  .mini { display: grid; grid-template-columns: 1.1fr 24px 1fr 24px 1fr; align-items: center; gap: 6px; margin-bottom: 10px; }
+  .mini .box { padding: 8px 10px; font-size: 15px; }
+  .mini .arrow { margin: 0; font-size: 20px; }
+  .foot { margin-top: 22px; font-size: 14px; color: #4a5360; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Choice-to-practice flow</h1>
+  <p class="sub">Team TARS · Personal Growth Framework · Task 3 sketch · Scenario: exam worry the night before a test (simulated)</p>
+
+  <div class="row"><div class="box step"><span class="n">1</span><b>Activities list</b><small>Participant taps "The night before the test"</small></div></div>
+  <div class="arrow">↓</div>
+  <div class="row"><div class="box step"><span class="n">2</span><b>Short scenario (3 lines)</b><small>"Simulated story" label · Arjun, 10:15 pm, test at 9 am, busy class group chat</small></div></div>
+  <div class="arrow">↓</div>
+  <div class="row"><div class="box step"><span class="n">3</span><b>Choice point</b><small>"Arjun feels uneasy. What does he do next?" · 3 buttons</small></div></div>
+
+  <div class="fan"><svg viewBox="0 0 920 34" preserveAspectRatio="none"><path d="M460 0 V14 M153 14 H767 M153 14 V34 M460 14 V34 M767 14 V34" stroke="#1f3a5f" stroke-width="3" fill="none"/></svg></div>
+
+  <div class="cols">
+    <div class="col">
+      <div class="box opt"><span class="n">A</span><b>Keep reading the chat</b><small>compare notes with friends</small></div>
+      <div class="arrow">↓</div>
+      <div class="box out"><b>Outcome: worry grows</b><small>tags: exam worry · phone pull</small></div>
+      <div class="arrow">↓</div>
+      <div class="box refl"><span class="n">Reflect now</span>
+        <ul><li>What pulled you to keep reading?</li><li>What might help you stop next time?</li></ul></div>
+      <div class="arrow">↓</div>
+      <div class="box prac"><span class="n">Practice</span><b>One-minute breathing pause</b><small>calming breath: in 4, out 6</small></div>
+    </div>
+    <div class="col">
+      <div class="box opt"><span class="n">B</span><b>Cram one more chapter</b><small>stay up past midnight</small></div>
+      <div class="arrow">↓</div>
+      <div class="box out"><b>Outcome: late-night push</b><small>tags: exam worry · staying up late</small></div>
+      <div class="arrow">↓</div>
+      <div class="box refl"><span class="n">Reflect now</span>
+        <ul><li>What made one more chapter feel needed?</li><li>What would tell you "ready enough" next time?</li></ul></div>
+      <div class="arrow">↓</div>
+      <div class="box prac"><span class="n">Practice</span><b>Two-line evening note</b><small>write tomorrow's one topic, then stop</small></div>
+    </div>
+    <div class="col">
+      <div class="box opt"><span class="n">C</span><b>Pause, note one topic, sleep</b><small>phone face down</small></div>
+      <div class="arrow">↓</div>
+      <div class="box out"><b>Outcome: settled for the night</b><small>tags: none (plan kept)</small></div>
+      <div class="arrow">↓</div>
+      <div class="box refl"><span class="n">Reflect now</span>
+        <ul><li>What helped Arjun choose this?</li><li>What could help you do the same next time?</li></ul></div>
+      <div class="arrow">↓</div>
+      <div class="box prac"><span class="n">Practice</span><b>Phone out of reach at bedtime</b><small>keeps the calmer evening going</small></div>
+    </div>
+  </div>
+
+  <div class="fan"><svg viewBox="0 0 920 34" preserveAspectRatio="none"><path d="M153 0 V20 M460 0 V20 M767 0 V20 M153 20 H767 M460 20 V34" stroke="#1f3a5f" stroke-width="3" fill="none"/></svg></div>
+  <div class="row"><div class="box end"><span class="n">4</span><b>Try it</b><small>Practice page: if-then plan · steps · "Try it now" · quick check-in (not saved)<br>Then: <b style="display:inline;font-size:15px">Try another choice</b> (back to step 3) or <b style="display:inline;font-size:15px">Back to activities</b></small></div></div>
+
+  <div class="legend">
+    <span style="--c:#b26a00;--b:#fff6e5">Participant choice</span>
+    <span style="--c:#1f3a5f;--b:#fff">Outcome (dashed) / screen</span>
+    <span style="--c:#4b2a87;--b:#f4effc">Reflection shown straight after the choice</span>
+    <span style="--c:#2e7d5b;--b:#e5f3ec">Mapped practice</span>
+  </div>
+
+  <div class="second">
+    <h2>Second path: phone-use journey (same pattern)</h2>
+    <p class="sub" style="margin-bottom:10px">Scenario: "Just one more video" (simulated, 11:25 pm). Choice → reflect now → practice.</p>
+    <div class="mini">
+      <div class="box opt"><b style="font-size:15px">Watch one more video</b></div><div class="arrow">→</div>
+      <div class="box refl" style="text-align:center">What made the next tap easy?</div><div class="arrow">→</div>
+      <div class="box prac"><b style="font-size:15px">Phone out of reach at bedtime</b></div>
+    </div>
+    <div class="mini">
+      <div class="box opt"><b style="font-size:15px">Put phone across the room</b></div><div class="arrow">→</div>
+      <div class="box refl" style="text-align:center">What helped you move it?</div><div class="arrow">→</div>
+      <div class="box prac"><b style="font-size:15px">Start tracker (count the nights)</b></div>
+    </div>
+  </div>
+
+  <p class="foot">Simulated scenarios only. No personal details are collected; reflection answers are optional and not saved. Self-discovery, not therapy or medical advice. Outcome-to-practice links live in data/content.json, not in screen code.</p>
+</div>
+</body>
+</html>

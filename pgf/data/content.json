@@ -1,0 +1,451 @@
+{
+  "formatVersion": 1,
+  "updatedAt": "2026-12-26",
+  "outcomeTags": [
+    {
+      "id": "phone-pull",
+      "label": "Phone pulls me away"
+    },
+    {
+      "id": "late-night",
+      "label": "Staying up too late"
+    },
+    {
+      "id": "low-energy",
+      "label": "Too tired to start"
+    },
+    {
+      "id": "vague-plan",
+      "label": "Plan was too vague"
+    },
+    {
+      "id": "all-or-nothing",
+      "label": "All-or-nothing thinking"
+    },
+    {
+      "id": "friends-pull",
+      "label": "Friends change the plan"
+    },
+    {
+      "id": "exam-worry",
+      "label": "Worry before exams"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-game-two-minute-start",
+      "type": "game",
+      "title": "The two-minute start",
+      "simulated": true,
+      "area": "study",
+      "minutes": 5,
+      "summary": "A tiny challenge to get past the hardest part of studying: starting.",
+      "content": [
+        "This is a simulated challenge made up by the team. It is not based on a real participant's results.",
+        "Pick one study task you have been putting off.",
+        "Set a timer for 2 minutes and start. You only have to do 2 minutes."
+      ],
+      "choicePoint": {
+        "prompt": "The timer rings. What do you do?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Keep going for a bit",
+            "feedback": "Starting was the hard part. Once you begin, it often gets easier to continue.",
+            "outcomeTags": [],
+            "reflectionQuestions": [
+              "What made it easier to keep going once you'd started?",
+              "How could you set up your next start the same way?"
+            ],
+            "practiceId": "prac-start-tracker",
+            "outcome": "Momentum"
+          },
+          {
+            "id": "b",
+            "text": "Stop for now",
+            "feedback": "That's fine. You still started, and two minutes counts.",
+            "outcomeTags": [
+              "all-or-nothing"
+            ],
+            "reflectionQuestions": [
+              "What made stopping feel right at that point?",
+              "What might make the next two minutes a little easier?"
+            ],
+            "practiceId": "prac-start-tracker",
+            "outcome": "A small start still counts"
+          },
+          {
+            "id": "c",
+            "text": "Pick up my phone",
+            "feedback": "The phone is an easy escape when a task feels heavy. Noticing that is useful.",
+            "outcomeTags": [
+              "phone-pull"
+            ],
+            "reflectionQuestions": [
+              "What pulled you toward your phone just then?",
+              "Where could your phone be the next time you start?"
+            ],
+            "practiceId": "prac-phone-away-study",
+            "outcome": "Phone escape"
+          }
+        ],
+        "reflectionQuestions": [
+          "Was starting easier or harder than you expected?",
+          "What usually happens in the minute before you avoid a task?"
+        ]
+      },
+      "questions": [],
+      "reflectionQuestions": [
+        "What is one task you could try the two-minute start on this week?"
+      ],
+      "outcomeTags": [
+        "low-energy",
+        "all-or-nothing"
+      ],
+      "matchingPracticeIds": [
+        "prac-start-tracker",
+        "prac-phone-away-study"
+      ]
+    },
+    {
+      "id": "act-story-night-before",
+      "type": "story",
+      "title": "The night before the test",
+      "simulated": true,
+      "area": "study",
+      "minutes": 8,
+      "summary": "Explore a choice when fear of failing makes it hard to stop studying.",
+      "content": [
+        "This is a simulated story, not a real participant’s experience.",
+        "Arjun has a test at 9 am. It is 10:15 pm and he has revised most topics.",
+        "His class group chat keeps buzzing with notes. He worries that he might fail even though he has prepared. He is unsure whether to keep studying or pause for the night."
+      ],
+      "choicePoint": {
+        "prompt": "Arjun is worried about failing the test. What does he do next?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Keep reading the chat to compare notes",
+            "outcome": "Worry grows",
+            "feedback": "Comparing can feel like preparing, but it often adds worry and keeps the phone in hand.",
+            "outcomeTags": [
+              "exam-worry",
+              "phone-pull"
+            ],
+            "reflectionQuestions": [
+              "What made comparing notes feel important when Arjun was afraid of failing?",
+              "What could help him pause when that worry shows up next time?"
+            ],
+            "practiceId": "prac-breathing-pause"
+          },
+          {
+            "id": "b",
+            "text": "Cram one more chapter past midnight",
+            "outcome": "Late-night push",
+            "feedback": "One more chapter can feel safer, but less sleep can make the morning harder.",
+            "outcomeTags": [
+              "exam-worry",
+              "late-night"
+            ],
+            "reflectionQuestions": [
+              "What fear or pressure made one more chapter feel necessary?",
+              "What would help Arjun recognise that he has prepared enough for tonight?"
+            ],
+            "practiceId": "prac-evening-note"
+          },
+          {
+            "id": "c",
+            "text": "Pause, note one topic for the morning, and sleep",
+            "outcome": "Settled for the night",
+            "feedback": "A short pause and one clear next step can make it easier to stop for the night.",
+            "outcomeTags": [
+              "exam-worry"
+            ],
+            "reflectionQuestions": [
+              "What helped Arjun pause even though he was afraid of failing?",
+              "What small next step might help him feel ready to stop studying next time?"
+            ],
+            "practiceId": "prac-evening-note"
+          }
+        ],
+        "reflectionQuestions": [
+          "When worry shows up before an exam, what do you usually reach for?",
+          "What helps you feel ready enough to stop for the night?"
+        ]
+      },
+      "questions": [],
+      "reflectionQuestions": [
+        "Which part of Arjun's evening feels familiar to you, if any?"
+      ],
+      "outcomeTags": [
+        "exam-worry",
+        "phone-pull"
+      ],
+      "matchingPracticeIds": [
+        "prac-breathing-pause",
+        "prac-evening-note",
+        "prac-phone-out"
+      ],
+      "journeyTitle": "Fear of failure and exam anxiety"
+    },
+    {
+      "id": "act-exp-phone-outside",
+      "type": "experiment",
+      "title": "Phone outside the room: a 3-night experiment",
+      "simulated": true,
+      "area": "phone",
+      "minutes": 5,
+      "summary": "Notice what pulls you to your phone and set a bedtime intention.",
+      "content": [
+        "This is a simulated experiment made up by the team, not real participant data.",
+        "Imagine trying a three-night experiment: leave your phone out of reach at bedtime and notice what happens.",
+        "On the second night, you remember a message you did not reply to. Your phone is nearby and you feel tempted to check it. The choice below is only a scenario."
+      ],
+      "choicePoint": {
+        "prompt": "Night 2. You remember a message you didn't reply to. What do you do?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Get up and check the phone \"just quickly\"",
+            "feedback": "That's a common moment. Seeing what pulled you back is part of the experiment.",
+            "outcomeTags": [
+              "phone-pull",
+              "late-night"
+            ],
+            "reflectionQuestions": [
+              "What influenced the urge to check the message: habit, curiosity, or pressure to reply?",
+              "What could help you pause and decide whether checking can wait?"
+            ],
+            "practiceId": "prac-phone-out",
+            "outcome": "Pulled back to the phone"
+          },
+          {
+            "id": "b",
+            "text": "Make a mental note to reply in the morning",
+            "feedback": "Most messages can wait until morning. You kept the experiment going.",
+            "outcomeTags": [],
+            "reflectionQuestions": [
+              "What influenced your choice to leave the phone until morning?",
+              "What cue or small intention could make that choice easier next time?"
+            ],
+            "practiceId": "prac-phone-out",
+            "outcome": "Experiment kept going"
+          }
+        ],
+        "reflectionQuestions": [
+          "What pulled you toward the phone or helped you leave it alone?",
+          "What small intention could you set before bedtime?"
+        ]
+      },
+      "questions": [],
+      "reflectionQuestions": [
+        "What phone-use intention would you like to try, if any?"
+      ],
+      "outcomeTags": [
+        "phone-pull",
+        "late-night"
+      ],
+      "matchingPracticeIds": [
+        "prac-phone-out"
+      ],
+      "journeyTitle": "Phone usage and intentional pauses"
+    },
+    {
+      "id": "act-quiz-plans-that-stick",
+      "type": "quiz",
+      "title": "Which plans stick?",
+      "simulated": true,
+      "area": "general",
+      "minutes": 4,
+      "summary": "Three quick questions about turning an intention into a plan.",
+      "content": [
+        "The examples in this quiz are simulated, not real participant stories.",
+        "Pick the answer that seems most likely to work. There are no grades."
+      ],
+      "questions": [
+        {
+          "question": "Riya wants to study more. Which plan is easiest to act on?",
+          "options": [
+            "I will study harder this week",
+            "If I finish dinner, then I open my notes for 20 minutes"
+          ],
+          "answerIndex": 1,
+          "explanation": "It names a moment (after dinner) and one clear action, so she knows exactly when to start."
+        },
+        {
+          "question": "Kabir skipped his walk one day. What helps most?",
+          "options": [
+            "Decide the week is ruined and start over next month",
+            "Treat it as one missed day and walk tomorrow"
+          ],
+          "answerIndex": 1,
+          "explanation": "One missed day doesn't undo a habit. All-or-nothing thinking makes it easier to give up."
+        },
+        {
+          "question": "Which cue is most useful for an if-then plan?",
+          "options": [
+            "When I feel motivated",
+            "When my 10:45 pm alarm rings"
+          ],
+          "answerIndex": 1,
+          "explanation": "A clear, regular cue such as a time or an alarm happens whether or not you feel motivated."
+        }
+      ],
+      "reflectionQuestions": [
+        "Think of one thing you keep meaning to do. What could the 'if' part of your plan be?"
+      ],
+      "outcomeTags": [
+        "vague-plan",
+        "all-or-nothing"
+      ],
+      "matchingPracticeIds": [
+        "prac-evening-note"
+      ]
+    }
+  ],
+  "practices": [
+    {
+      "id": "prac-breathing-pause",
+      "name": "One-minute breathing pause",
+      "area": "study",
+      "purpose": "Take a short break when worry builds, and notice how you feel before you carry on.",
+      "minutes": 2,
+      "forOutcomeTags": [
+        "exam-worry"
+      ],
+      "whenToUse": "An optional pause for when worry builds up while studying or before an exam.",
+      "ifThen": "If I notice worry building while I study, then I take a one-minute breathing pause before I continue.",
+      "steps": [
+        "Sit comfortably. Keep your phone where you can see it, or read the next steps first.",
+        "Breathe in gently for a count of 4.",
+        "Breathe out slowly for a count of 6.",
+        "Repeat for about a minute, at your own pace. If counting feels uncomfortable, breathe normally or stop.",
+        "Pick one small thing to do next."
+      ],
+      "finishMessage": "That's the whole pause. Carry on with your day when you're ready.",
+      "logPrompt": {
+        "question": "How was the pause?",
+        "options": [
+          "Easy",
+          "Okay",
+          "Tricky"
+        ],
+        "followUp": "What did you notice during the pause, if anything?"
+      }
+    },
+    {
+      "id": "prac-evening-note",
+      "name": "Two-line evening note",
+      "area": "general",
+      "purpose": "Look back at one plan from today, without judging it.",
+      "minutes": 3,
+      "forOutcomeTags": [
+        "vague-plan",
+        "all-or-nothing",
+        "exam-worry"
+      ],
+      "whenToUse": "An optional end-of-day note for when plans keep slipping or your head feels full.",
+      "ifThen": "If I get into bed, then I write two lines: what I planned today and one thing that got in the way.",
+      "steps": [
+        "Get a notebook or your own notes app. Your note stays with you, not in this app.",
+        "Line 1: write one thing you planned to do today.",
+        "Line 2: write one thing that helped or got in the way.",
+        "Stop there. Two lines are enough."
+      ],
+      "finishMessage": "Your two lines are done. You can put the day down now.",
+      "logPrompt": {
+        "question": "How was writing your two lines?",
+        "options": [
+          "Easy",
+          "Okay",
+          "Tricky"
+        ],
+        "followUp": "Is there one small thing you'd like to try tomorrow?"
+      }
+    },
+    {
+      "id": "prac-start-tracker",
+      "name": "Start tracker",
+      "area": "study",
+      "purpose": "Practise starting a task, and notice each start.",
+      "minutes": 3,
+      "forOutcomeTags": [
+        "low-energy",
+        "all-or-nothing"
+      ],
+      "whenToUse": "When getting started is the hardest part and you want to notice small wins.",
+      "ifThen": "If I sit down to study, then I set a two-minute timer and start, and tick today when I do.",
+      "steps": [
+        "Pick one task you tend to put off.",
+        "Set a two-minute timer and begin.",
+        "When the timer rings, choose to carry on or stop. Both count as a start."
+      ],
+      "finishMessage": "You made a start. That is all this practice asks for.",
+      "logPrompt": {
+        "question": "How was getting started?",
+        "options": [
+          "Easy",
+          "Okay",
+          "Tricky"
+        ],
+        "followUp": "What made starting easier or harder?"
+      }
+    },
+    {
+      "id": "prac-phone-out",
+      "name": "Phone out of reach at bedtime",
+      "area": "phone",
+      "purpose": "Pause before reaching for your phone and set a small, practical intention for bedtime.",
+      "minutes": 3,
+      "forOutcomeTags": [
+        "phone-pull",
+        "late-night"
+      ],
+      "whenToUse": "When you plan to sleep at a set time but your phone keeps you up.",
+      "ifThen": "If it is [your bedtime minus 15 minutes], then I put my phone [somewhere out of reach].",
+      "steps": [
+        "Pause for a few seconds. Notice the urge to check your phone, without judging it.",
+        "Choose a bedtime and a safe spot for your phone that you cannot reach from bed.",
+        "Set an intention: when your bedtime reminder rings, put your phone in that spot. Keep it accessible for any important calls or emergencies.",
+        "Set the reminder now if you want to try your plan tonight. You can log this planning practice without claiming you have already put the phone away."
+      ],
+      "finishMessage": "Your intention is set. Log this planning practice if you tried it; moving the phone at bedtime is a separate action to try later.",
+      "logPrompt": {
+        "question": "How was setting your phone intention?",
+        "options": [
+          "Easy",
+          "Okay",
+          "Tricky"
+        ],
+        "followUp": "What might help you follow your intention tonight?"
+      }
+    },
+    {
+      "id": "prac-phone-away-study",
+      "name": "Phone away while I start",
+      "area": "study",
+      "purpose": "Give yourself a few minutes to start studying without your phone nearby.",
+      "minutes": 12,
+      "forOutcomeTags": [
+        "phone-pull"
+      ],
+      "whenToUse": "When your phone pulls you away in the first few minutes of studying.",
+      "ifThen": "If I sit down to study, then I put my phone in my bag or another room for the first 10 minutes.",
+      "steps": [
+        "Pick what you will study first.",
+        "Choose where your phone will go, such as your bag or another room.",
+        "Put your phone there and study for about 10 minutes. Then come back and tap Finish."
+      ],
+      "finishMessage": "That's your phone-away start done. Check your phone now if you want to.",
+      "logPrompt": {
+        "question": "How was starting without your phone?",
+        "options": [
+          "Easy",
+          "Okay",
+          "Tricky"
+        ],
+        "followUp": "What made it easier or harder?"
+      }
+    }
+  ]
+}

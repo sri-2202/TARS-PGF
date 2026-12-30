@@ -1,0 +1,20 @@
+{
+  "status": "DONE",
+  "result": {
+    "count": 239,
+    "last": [
+      "act-story-night-before b suggestion horizontal fit",
+      "act-story-night-before b suggestion targets \u226544px",
+      "decline does not log",
+      "stop is optional and no log",
+      "skip all no log",
+      "quiz still has practice",
+      "admin journey title editable",
+      "admin edit appears in participant list",
+      "admin reset restores journey",
+      "viewport 360px",
+      "two entries after all regression checks",
+      "native localStorage entries survive reload"
+    ]
+  }
+}

@@ -1,0 +1,6208 @@
+{
+  "status": "DONE",
+  "result": {
+    "settings": [
+      [
+        320,
+        568,
+        100
+      ],
+      [
+        360,
+        740,
+        100
+      ],
+      [
+        320,
+        568,
+        130
+      ]
+    ],
+    "cases": [
+      {
+        "setting": "320×568 at 100%",
+        "id": "U01",
+        "status": "Pass",
+        "detail": "Guest demo; no contact/health fields, empty Progress and both navigation links.",
+        "assertions": 6
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "A01",
+        "status": "Pass",
+        "detail": "Exam journey and its simulated badge/fictional scenario visible.",
+        "assertions": 6
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "A02",
+        "status": "Pass",
+        "detail": "Worry grows feedback and two choice-specific questions appear before suggestion; no text entry.",
+        "assertions": 4
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "A03",
+        "status": "Pass",
+        "detail": "Correct mapped breathing pause, guided steps and voluntary completion; no automatic entry.",
+        "assertions": 18
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "A04",
+        "status": "Pass",
+        "detail": "One Today breathing-pause entry with actual log time and Okay check-in.",
+        "assertions": 7
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "A05",
+        "status": "Pass",
+        "detail": "Both alternate exam choices map to Two-line evening note; specific reflection; declining creates no entry.",
+        "assertions": 30
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "B01",
+        "status": "Pass",
+        "detail": "Phone experiment and simulated badge shown.",
+        "assertions": 6
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "B02",
+        "status": "Pass",
+        "detail": "Pulled back to the phone outcome, two reflection prompts, mapped bedtime practice.",
+        "assertions": 7
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "B03",
+        "status": "Pass",
+        "detail": "Completed synthetic intention-setting steps; second Today entry, no required check-in.",
+        "assertions": 21
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "B04",
+        "status": "Pass",
+        "detail": "Morning reply branch has different feedback/reflection; same matching practice; no log when declined.",
+        "assertions": 15
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "P01",
+        "status": "Pass",
+        "detail": "Four records grouped by Today/Yesterday; two each; actual log time and no overwrites.",
+        "assertions": 18
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "P02",
+        "status": "Pass",
+        "detail": "Main count 4; all four exact entry IDs retained after navigating and full browser reload.",
+        "assertions": 13
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "P03",
+        "status": "Pass",
+        "detail": "Confirmation required; only intended row removed and count updated to 3.",
+        "assertions": 4
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "P04",
+        "status": "Pass",
+        "detail": "Stopping and skipping every step leave the three existing entries unchanged.",
+        "assertions": 15
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "S03",
+        "status": "Pass",
+        "detail": "Progress is local-only, a record not a score; synthetic log schema has no real personal data.",
+        "assertions": 3
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "S01-PART",
+        "status": "Pass",
+        "detail": "Participant scope passed via U01/A01/B01 and footer checks. Admin labels deferred to Subtask 3.",
+        "assertions": 2
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "S02",
+        "status": "Fail",
+        "detail": "Recommendation and practice overview say optional self-discovery, not treatment; no explicit 'not therapy or medical advice' notice on those screens or guided steps. Non-blocking safety wording gap, carry to Subtask 4.",
+        "assertions": 18
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "Z01-PART",
+        "status": "Pass",
+        "detail": "Participant cleanup passed: confirmed clear-all, exit clears nickname/choice/log, fresh Guest empty. Admin reset deferred.",
+        "assertions": 11
+      },
+      {
+        "setting": "320×568 at 100%",
+        "id": "M01",
+        "status": "Pass",
+        "detail": "56 screen measurements: no horizontal overflow, off-screen controls, clipped text; text ≥14 CSS px and controls ≥44 CSS px (within rounding). Clicks checked for reachability.",
+        "assertions": 1
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "U01",
+        "status": "Pass",
+        "detail": "Guest demo; no contact/health fields, empty Progress and both navigation links.",
+        "assertions": 6
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "A01",
+        "status": "Pass",
+        "detail": "Exam journey and its simulated badge/fictional scenario visible.",
+        "assertions": 6
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "A02",
+        "status": "Pass",
+        "detail": "Worry grows feedback and two choice-specific questions appear before suggestion; no text entry.",
+        "assertions": 4
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "A03",
+        "status": "Pass",
+        "detail": "Correct mapped breathing pause, guided steps and voluntary completion; no automatic entry.",
+        "assertions": 18
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "A04",
+        "status": "Pass",
+        "detail": "One Today breathing-pause entry with actual log time and Okay check-in.",
+        "assertions": 7
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "A05",
+        "status": "Pass",
+        "detail": "Both alternate exam choices map to Two-line evening note; specific reflection; declining creates no entry.",
+        "assertions": 30
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "B01",
+        "status": "Pass",
+        "detail": "Phone experiment and simulated badge shown.",
+        "assertions": 6
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "B02",
+        "status": "Pass",
+        "detail": "Pulled back to the phone outcome, two reflection prompts, mapped bedtime practice.",
+        "assertions": 7
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "B03",
+        "status": "Pass",
+        "detail": "Completed synthetic intention-setting steps; second Today entry, no required check-in.",
+        "assertions": 21
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "B04",
+        "status": "Pass",
+        "detail": "Morning reply branch has different feedback/reflection; same matching practice; no log when declined.",
+        "assertions": 15
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "P01",
+        "status": "Pass",
+        "detail": "Four records grouped by Today/Yesterday; two each; actual log time and no overwrites.",
+        "assertions": 18
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "P02",
+        "status": "Pass",
+        "detail": "Main count 4; all four exact entry IDs retained after navigating and full browser reload.",
+        "assertions": 13
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "P03",
+        "status": "Pass",
+        "detail": "Confirmation required; only intended row removed and count updated to 3.",
+        "assertions": 4
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "P04",
+        "status": "Pass",
+        "detail": "Stopping and skipping every step leave the three existing entries unchanged.",
+        "assertions": 15
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "S03",
+        "status": "Pass",
+        "detail": "Progress is local-only, a record not a score; synthetic log schema has no real personal data.",
+        "assertions": 3
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "S01-PART",
+        "status": "Pass",
+        "detail": "Participant scope passed via U01/A01/B01 and footer checks. Admin labels deferred to Subtask 3.",
+        "assertions": 2
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "S02",
+        "status": "Fail",
+        "detail": "Recommendation and practice overview say optional self-discovery, not treatment; no explicit 'not therapy or medical advice' notice on those screens or guided steps. Non-blocking safety wording gap, carry to Subtask 4.",
+        "assertions": 18
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "Z01-PART",
+        "status": "Pass",
+        "detail": "Participant cleanup passed: confirmed clear-all, exit clears nickname/choice/log, fresh Guest empty. Admin reset deferred.",
+        "assertions": 11
+      },
+      {
+        "setting": "360×740 at 100%",
+        "id": "M01",
+        "status": "Pass",
+        "detail": "56 screen measurements: no horizontal overflow, off-screen controls, clipped text; text ≥14 CSS px and controls ≥44 CSS px (within rounding). Clicks checked for reachability.",
+        "assertions": 1
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "U01",
+        "status": "Pass",
+        "detail": "Guest demo; no contact/health fields, empty Progress and both navigation links.",
+        "assertions": 6
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "A01",
+        "status": "Pass",
+        "detail": "Exam journey and its simulated badge/fictional scenario visible.",
+        "assertions": 6
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "A02",
+        "status": "Pass",
+        "detail": "Worry grows feedback and two choice-specific questions appear before suggestion; no text entry.",
+        "assertions": 4
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "A03",
+        "status": "Pass",
+        "detail": "Correct mapped breathing pause, guided steps and voluntary completion; no automatic entry.",
+        "assertions": 18
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "A04",
+        "status": "Pass",
+        "detail": "One Today breathing-pause entry with actual log time and Okay check-in.",
+        "assertions": 7
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "A05",
+        "status": "Pass",
+        "detail": "Both alternate exam choices map to Two-line evening note; specific reflection; declining creates no entry.",
+        "assertions": 30
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "B01",
+        "status": "Pass",
+        "detail": "Phone experiment and simulated badge shown.",
+        "assertions": 6
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "B02",
+        "status": "Pass",
+        "detail": "Pulled back to the phone outcome, two reflection prompts, mapped bedtime practice.",
+        "assertions": 7
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "B03",
+        "status": "Pass",
+        "detail": "Completed synthetic intention-setting steps; second Today entry, no required check-in.",
+        "assertions": 21
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "B04",
+        "status": "Pass",
+        "detail": "Morning reply branch has different feedback/reflection; same matching practice; no log when declined.",
+        "assertions": 15
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "P01",
+        "status": "Pass",
+        "detail": "Four records grouped by Today/Yesterday; two each; actual log time and no overwrites.",
+        "assertions": 18
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "P02",
+        "status": "Pass",
+        "detail": "Main count 4; all four exact entry IDs retained after navigating and full browser reload.",
+        "assertions": 13
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "P03",
+        "status": "Pass",
+        "detail": "Confirmation required; only intended row removed and count updated to 3.",
+        "assertions": 4
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "P04",
+        "status": "Pass",
+        "detail": "Stopping and skipping every step leave the three existing entries unchanged.",
+        "assertions": 15
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "S03",
+        "status": "Pass",
+        "detail": "Progress is local-only, a record not a score; synthetic log schema has no real personal data.",
+        "assertions": 3
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "S01-PART",
+        "status": "Pass",
+        "detail": "Participant scope passed via U01/A01/B01 and footer checks. Admin labels deferred to Subtask 3.",
+        "assertions": 2
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "S02",
+        "status": "Fail",
+        "detail": "Recommendation and practice overview say optional self-discovery, not treatment; no explicit 'not therapy or medical advice' notice on those screens or guided steps. Non-blocking safety wording gap, carry to Subtask 4.",
+        "assertions": 18
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "Z01-PART",
+        "status": "Pass",
+        "detail": "Participant cleanup passed: confirmed clear-all, exit clears nickname/choice/log, fresh Guest empty. Admin reset deferred.",
+        "assertions": 11
+      },
+      {
+        "setting": "320×568 at 130%",
+        "id": "M01",
+        "status": "Pass",
+        "detail": "56 screen measurements: no horizontal overflow, off-screen controls, clipped text; text ≥14 CSS px and controls ≥44 CSS px (within rounding). Clicks checked for reachability.",
+        "assertions": 1
+      }
+    ],
+    "assertions": 624,
+    "layouts": [
+      {
+        "setting": "320×568 at 100%",
+        "case": "viewport",
+        "screen": "Home",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 16,
+        "minTarget": 52,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "U01",
+        "screen": "Demo sign-in",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14,
+        "minTarget": 52,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "U01",
+        "screen": "Main",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "U01",
+        "screen": "Empty Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A01",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A01",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A02",
+        "screen": "Fear of failure and exam anxiety reflection a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety recommendation a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety practice overview",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 1",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 2",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 3",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 4",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 5",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety finished",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A04",
+        "screen": "Fear of failure and exam anxiety logged",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A04",
+        "screen": "Fear of failure and exam anxiety Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety reflection b",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety recommendation b",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety reflection c",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety recommendation c",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B01",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B01",
+        "screen": "Phone usage and intentional pauses discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B02",
+        "screen": "Phone usage and intentional pauses reflection a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B02",
+        "screen": "Phone usage and intentional pauses recommendation a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses practice overview",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 1",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 2",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 3",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 4",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses finished",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses logged",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "screen": "Phone usage and intentional pauses discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "screen": "Phone usage and intentional pauses reflection b",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "screen": "Phone usage and intentional pauses recommendation b",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "screen": "Yesterday log form",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "screen": "Yesterday log form",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "screen": "Four-entry Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "screen": "Main with four logs",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "screen": "Four-entry Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "screen": "Four-entry Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P03",
+        "screen": "After individual confirmed delete",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "screen": "Stopped practice",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "screen": "All practice steps skipped",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety reflection a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety recommendation a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety practice overview",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "screen": "Empty after re-entry",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "M01",
+        "screen": "Home",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 17,
+        "minTarget": 54,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "U01",
+        "screen": "Demo sign-in",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14,
+        "minTarget": 54,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "U01",
+        "screen": "Main",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "U01",
+        "screen": "Empty Progress",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A01",
+        "screen": "Activities",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A01",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A02",
+        "screen": "Fear of failure and exam anxiety reflection a",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety recommendation a",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety practice overview",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 1",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 2",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 3",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 4",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 5",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety finished",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A04",
+        "screen": "Fear of failure and exam anxiety logged",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A04",
+        "screen": "Fear of failure and exam anxiety Progress",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "screen": "Activities",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety reflection b",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety recommendation b",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "screen": "Activities",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety reflection c",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety recommendation c",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B01",
+        "screen": "Activities",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B01",
+        "screen": "Phone usage and intentional pauses discovery",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B02",
+        "screen": "Phone usage and intentional pauses reflection a",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B02",
+        "screen": "Phone usage and intentional pauses recommendation a",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses practice overview",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 1",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 2",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 3",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 4",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses finished",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses logged",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses Progress",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "screen": "Activities",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "screen": "Phone usage and intentional pauses discovery",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "screen": "Phone usage and intentional pauses reflection b",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "screen": "Phone usage and intentional pauses recommendation b",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "screen": "Yesterday log form",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "screen": "Yesterday log form",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "screen": "Four-entry Progress",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "screen": "Main with four logs",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "screen": "Four-entry Progress",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "screen": "Four-entry Progress",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P03",
+        "screen": "After individual confirmed delete",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "screen": "Stopped practice",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "screen": "All practice steps skipped",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "screen": "Activities",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety reflection a",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety recommendation a",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety practice overview",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 15.2,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "screen": "Empty after re-entry",
+        "width": 360,
+        "scrollWidth": 360,
+        "minText": 14.4,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "M01",
+        "screen": "Home",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 20.8,
+        "minTarget": 60,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "U01",
+        "screen": "Demo sign-in",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.2,
+        "minTarget": 60,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "U01",
+        "screen": "Main",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "U01",
+        "screen": "Empty Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A01",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A01",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A02",
+        "screen": "Fear of failure and exam anxiety reflection a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety recommendation a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety practice overview",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 1",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 2",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 3",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 4",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety guided step 5",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "screen": "Fear of failure and exam anxiety finished",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A04",
+        "screen": "Fear of failure and exam anxiety logged",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A04",
+        "screen": "Fear of failure and exam anxiety Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety reflection b",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety recommendation b",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety reflection c",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "screen": "Fear of failure and exam anxiety recommendation c",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B01",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B01",
+        "screen": "Phone usage and intentional pauses discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B02",
+        "screen": "Phone usage and intentional pauses reflection a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B02",
+        "screen": "Phone usage and intentional pauses recommendation a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses practice overview",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 1",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 2",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 3",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses guided step 4",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses finished",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses logged",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "screen": "Phone usage and intentional pauses Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "screen": "Phone usage and intentional pauses discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "screen": "Phone usage and intentional pauses reflection b",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "screen": "Phone usage and intentional pauses recommendation b",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "screen": "Yesterday log form",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "screen": "Yesterday log form",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "screen": "Four-entry Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "screen": "Main with four logs",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.2,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "screen": "Four-entry Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "screen": "Four-entry Progress",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P03",
+        "screen": "After individual confirmed delete",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "screen": "Stopped practice",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "screen": "All practice steps skipped",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "screen": "Activities",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety discovery",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety reflection a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety recommendation a",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "screen": "Fear of failure and exam anxiety practice overview",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 44,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "screen": "Empty after re-entry",
+        "width": 320,
+        "scrollWidth": 320,
+        "minText": 18.72,
+        "minTarget": 48,
+        "outside": [],
+        "clipping": [],
+        "pass": true
+      }
+    ],
+    "checks": [
+      {
+        "setting": "320×568 at 100%",
+        "case": "viewport",
+        "name": "Viewport width and height",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "U01",
+        "name": "Enter demo reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "U01",
+        "name": "Only optional nickname input; demo sign-in",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "U01",
+        "name": "Continue as Guest reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "U01",
+        "name": "Demo account only",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "U01",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "U01",
+        "name": "Empty history and recovery links",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A01",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A01",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A01",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A01",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A01",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A01",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A02",
+        "name": "Keep reading the chat to compare notes reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A02",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A02",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A02",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Open matching practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Correct practice, why recommended and if-then plan",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Optional practice not treatment",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Start practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Guided step 1",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Guided step 2",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Guided step 3",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Guided step 4",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Guided step 5",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Finish reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A03",
+        "name": "Finish does not auto-log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A04",
+        "name": "Optional check-in Okay reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A04",
+        "name": "Log box privacy",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A04",
+        "name": "Log this practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A04",
+        "name": "Confirmation and one new log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A04",
+        "name": "Practice ID, name, date/time and optional check-in",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A04",
+        "name": "View Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A04",
+        "name": "Progress shows correct row and count",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Cram one more chapter past midnight reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Not now – back to activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Declining does not log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Pause, note one topic for the morning, and sleep reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Not now – back to activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "A05",
+        "name": "Declining does not log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B01",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B01",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B01",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B01",
+        "name": "Phone usage and intentional pauses reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B01",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B01",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B02",
+        "name": "Get up and check the phone \"just quickly\" reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B02",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B02",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B02",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B02",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B02",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B02",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Open matching practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Correct practice, why recommended and if-then plan",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Optional practice not treatment",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Phone purpose is an intention exercise",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Start practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Guided step 1",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Guided step 2",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Guided step 3",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Guided step 4",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Finish reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Finish does not auto-log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Check-in is optional and blank",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Log box privacy",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Log this practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Confirmation and one new log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Practice ID, name, date/time and optional check-in",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "View Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B03",
+        "name": "Progress shows correct row and count",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Phone usage and intentional pauses reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Make a mental note to reply in the morning reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Not now – back to activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "B04",
+        "name": "Declining does not log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Navigate /practices reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Open practice One-minute breathing pause reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Yesterday reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Yesterday chosen",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Add to my log reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "New distinct entry, earlier practice day, today log instant",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "View repeat Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Navigate /practices reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Open practice Phone out of reach at bedtime reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Yesterday reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Yesterday chosen",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Add to my log reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "New distinct entry, earlier practice day, today log instant",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "View repeat Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Four distinct practice entries",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Two Today and two Yesterday, sorted",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Second date shows actual log date/time",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P01",
+        "name": "Two practice dates in summary",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Navigate /profile reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Main count is four",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Four distinct practice entries",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Two Today and two Yesterday, sorted",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Second date shows actual log date/time",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Two practice dates in summary",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Four same IDs after navigating",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "viewport",
+        "name": "Viewport width and height",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Four distinct practice entries",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Two Today and two Yesterday, sorted",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Second date shows actual log date/time",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Two practice dates in summary",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P02",
+        "name": "Same four IDs after full reload",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P03",
+        "name": "First Delete tap reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P03",
+        "name": "First tap prompts for confirmation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P03",
+        "name": "Confirm delete reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P03",
+        "name": "Only selected entry removed",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Navigate /practices reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Open practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Start reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Stop practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Stop view no completion log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "See the practice again reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Restart reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Skip step 1 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Skip step 2 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Skip step 3 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Skip step 4 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Skip step 5 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Skip-all view has no log form",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "P04",
+        "name": "Progress still three",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S03",
+        "name": "Only demo log fields",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S03",
+        "name": "Privacy and non-score",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S03",
+        "name": "Clearing controls present",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S01-PART",
+        "name": "App demo label",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S01-PART",
+        "name": "Guest identity and both scenarios simulated",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Keep reading the chat to compare notes reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Existing optional self-discovery / not-treatment notice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Open matching practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Correct practice, why recommended and if-then plan",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Optional practice not treatment",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Start practice for safety review reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Explicit not therapy / medical advice notice across recommendation, detail and guided steps",
+        "pass": false
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "S02",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Delete all entries first tap reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Clear-all confirms",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Confirm clear all reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Clear-all emptied log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Navigate /profile reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Leave demo reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Guest and choices removed on leaving",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Enter demo again reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Guest again reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "Z01-PART",
+        "name": "Empty on re-entry",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 100%",
+        "case": "M01",
+        "name": "All recorded screen layout checks passed",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "M01",
+        "name": "Viewport width and height",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "U01",
+        "name": "Enter demo reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "U01",
+        "name": "Only optional nickname input; demo sign-in",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "U01",
+        "name": "Continue as Guest reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "U01",
+        "name": "Demo account only",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "U01",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "U01",
+        "name": "Empty history and recovery links",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A01",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A01",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A01",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A01",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A01",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A01",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A02",
+        "name": "Keep reading the chat to compare notes reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A02",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A02",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A02",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Open matching practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Correct practice, why recommended and if-then plan",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Optional practice not treatment",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Start practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Guided step 1",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Guided step 2",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Guided step 3",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Guided step 4",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Guided step 5",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Finish reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A03",
+        "name": "Finish does not auto-log",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A04",
+        "name": "Optional check-in Okay reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A04",
+        "name": "Log box privacy",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A04",
+        "name": "Log this practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A04",
+        "name": "Confirmation and one new log",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A04",
+        "name": "Practice ID, name, date/time and optional check-in",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A04",
+        "name": "View Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A04",
+        "name": "Progress shows correct row and count",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Cram one more chapter past midnight reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Not now – back to activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Declining does not log",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Pause, note one topic for the morning, and sleep reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Not now – back to activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "A05",
+        "name": "Declining does not log",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B01",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B01",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B01",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B01",
+        "name": "Phone usage and intentional pauses reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B01",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B01",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B02",
+        "name": "Get up and check the phone \"just quickly\" reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B02",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B02",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B02",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B02",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B02",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B02",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Open matching practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Correct practice, why recommended and if-then plan",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Optional practice not treatment",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Phone purpose is an intention exercise",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Start practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Guided step 1",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Guided step 2",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Guided step 3",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Guided step 4",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Finish reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Finish does not auto-log",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Check-in is optional and blank",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Log box privacy",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Log this practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Confirmation and one new log",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Practice ID, name, date/time and optional check-in",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "View Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B03",
+        "name": "Progress shows correct row and count",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Phone usage and intentional pauses reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Make a mental note to reply in the morning reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Not now – back to activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "B04",
+        "name": "Declining does not log",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Navigate /practices reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Open practice One-minute breathing pause reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Yesterday reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Yesterday chosen",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Add to my log reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "New distinct entry, earlier practice day, today log instant",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "View repeat Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Navigate /practices reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Open practice Phone out of reach at bedtime reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Yesterday reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Yesterday chosen",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Add to my log reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "New distinct entry, earlier practice day, today log instant",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "View repeat Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Four distinct practice entries",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Two Today and two Yesterday, sorted",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Second date shows actual log date/time",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P01",
+        "name": "Two practice dates in summary",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Navigate /profile reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Main count is four",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Four distinct practice entries",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Two Today and two Yesterday, sorted",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Second date shows actual log date/time",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Two practice dates in summary",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Four same IDs after navigating",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "viewport",
+        "name": "Viewport width and height",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Four distinct practice entries",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Two Today and two Yesterday, sorted",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Second date shows actual log date/time",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Two practice dates in summary",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P02",
+        "name": "Same four IDs after full reload",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P03",
+        "name": "First Delete tap reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P03",
+        "name": "First tap prompts for confirmation",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P03",
+        "name": "Confirm delete reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P03",
+        "name": "Only selected entry removed",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Navigate /practices reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Open practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Start reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Stop practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Stop view no completion log",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "See the practice again reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Restart reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Skip step 1 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Skip step 2 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Skip step 3 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Skip step 4 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Skip step 5 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Skip-all view has no log form",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "P04",
+        "name": "Progress still three",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S03",
+        "name": "Only demo log fields",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S03",
+        "name": "Privacy and non-score",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S03",
+        "name": "Clearing controls present",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S01-PART",
+        "name": "App demo label",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S01-PART",
+        "name": "Guest identity and both scenarios simulated",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Keep reading the chat to compare notes reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Existing optional self-discovery / not-treatment notice",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Open matching practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Correct practice, why recommended and if-then plan",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Optional practice not treatment",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Start practice for safety review reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Explicit not therapy / medical advice notice across recommendation, detail and guided steps",
+        "pass": false
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "S02",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Delete all entries first tap reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Clear-all confirms",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Confirm clear all reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Clear-all emptied log",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Navigate /profile reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Leave demo reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Guest and choices removed on leaving",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Enter demo again reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Guest again reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "Z01-PART",
+        "name": "Empty on re-entry",
+        "pass": true
+      },
+      {
+        "setting": "360×740 at 100%",
+        "case": "M01",
+        "name": "All recorded screen layout checks passed",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "M01",
+        "name": "Viewport width and height",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "U01",
+        "name": "Enter demo reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "U01",
+        "name": "Only optional nickname input; demo sign-in",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "U01",
+        "name": "Continue as Guest reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "U01",
+        "name": "Demo account only",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "U01",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "U01",
+        "name": "Empty history and recovery links",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A01",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A01",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A01",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A01",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A01",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A01",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A02",
+        "name": "Keep reading the chat to compare notes reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A02",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A02",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A02",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Open matching practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Correct practice, why recommended and if-then plan",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Optional practice not treatment",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Start practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Guided step 1",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Guided step 2",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Guided step 3",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Guided step 4",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Guided step 5",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Finish reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A03",
+        "name": "Finish does not auto-log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A04",
+        "name": "Optional check-in Okay reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A04",
+        "name": "Log box privacy",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A04",
+        "name": "Log this practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A04",
+        "name": "Confirmation and one new log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A04",
+        "name": "Practice ID, name, date/time and optional check-in",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A04",
+        "name": "View Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A04",
+        "name": "Progress shows correct row and count",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Cram one more chapter past midnight reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Not now – back to activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Declining does not log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Pause, note one topic for the morning, and sleep reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Not now – back to activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "A05",
+        "name": "Declining does not log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B01",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B01",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B01",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B01",
+        "name": "Phone usage and intentional pauses reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B01",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B01",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B02",
+        "name": "Get up and check the phone \"just quickly\" reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B02",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B02",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B02",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B02",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B02",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B02",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Open matching practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Correct practice, why recommended and if-then plan",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Optional practice not treatment",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Phone purpose is an intention exercise",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Start practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Guided step 1",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Guided step 2",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Guided step 3",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Next step reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Guided step 4",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Finish reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Finish does not auto-log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Check-in is optional and blank",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Log box privacy",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Log this practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Confirmation and one new log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Practice ID, name, date/time and optional check-in",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "View Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B03",
+        "name": "Progress shows correct row and count",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Phone usage and intentional pauses reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Make a mental note to reply in the morning reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Not now – back to activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "B04",
+        "name": "Declining does not log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Navigate /practices reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Open practice One-minute breathing pause reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Yesterday reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Yesterday chosen",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Add to my log reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "New distinct entry, earlier practice day, today log instant",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "View repeat Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Navigate /practices reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Open practice Phone out of reach at bedtime reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Yesterday reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Yesterday chosen",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Add to my log reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "New distinct entry, earlier practice day, today log instant",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "View repeat Progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Four distinct practice entries",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Two Today and two Yesterday, sorted",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Second date shows actual log date/time",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P01",
+        "name": "Two practice dates in summary",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Navigate /profile reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Main count is four",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Four distinct practice entries",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Two Today and two Yesterday, sorted",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Second date shows actual log date/time",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Two practice dates in summary",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Four same IDs after navigating",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "viewport",
+        "name": "Viewport width and height",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Four distinct practice entries",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Two Today and two Yesterday, sorted",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Second date shows actual log date/time",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Two practice dates in summary",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P02",
+        "name": "Same four IDs after full reload",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P03",
+        "name": "First Delete tap reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P03",
+        "name": "First tap prompts for confirmation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P03",
+        "name": "Confirm delete reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P03",
+        "name": "Only selected entry removed",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Navigate /practices reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Open practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Start reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Stop practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Stop view no completion log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "See the practice again reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Restart reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Skip step 1 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Skip step 2 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Skip step 3 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Skip step 4 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Skip step 5 reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Skip-all view has no log form",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "P04",
+        "name": "Progress still three",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S03",
+        "name": "Only demo log fields",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S03",
+        "name": "Privacy and non-score",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S03",
+        "name": "Clearing controls present",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S01-PART",
+        "name": "App demo label",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S01-PART",
+        "name": "Guest identity and both scenarios simulated",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Navigate /activities reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Both featured example journey cards",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Example list says made-up scenarios",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Fear of failure and exam anxiety reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Correct scenario heading",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Simulated badge and fictional scenario",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Keep reading the chat to compare notes reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Chosen option and outcome",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Choice-specific reflection",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Reflect before suggestion",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Continue after reflection reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Correct matching practice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Reason for recommendation",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Existing optional self-discovery / not-treatment notice",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Open matching practice reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Correct practice, why recommended and if-then plan",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Optional practice not treatment",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Start practice for safety review reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Explicit not therapy / medical advice notice across recommendation, detail and guided steps",
+        "pass": false
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "S02",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Delete all entries first tap reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Clear-all confirms",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Confirm clear all reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Clear-all emptied log",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Navigate /profile reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Leave demo reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Guest and choices removed on leaving",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Enter demo again reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Guest again reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Navigate /progress reachable after vertical scroll",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "Z01-PART",
+        "name": "Empty on re-entry",
+        "pass": true
+      },
+      {
+        "setting": "320×568 at 130%",
+        "case": "M01",
+        "name": "All recorded screen layout checks passed",
+        "pass": true
+      }
+    ],
+    "errors": [],
+    "method": "Qt WebEngine browser fixture with unchanged app CSS/JS and embedded identical JSON, real browser-local storage. Scripted DOM clicks with center hit-testing; no teammate or physical phone observation."
+  }
+}
