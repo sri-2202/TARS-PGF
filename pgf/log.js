@@ -71,7 +71,7 @@ function drawLogBox(el, p, askDay) {
     ${row("check", p.logPrompt.options.map(o => [o, o]))}
     <button type="button" class="btn log-save">${askDay ? "Add to my log" : "Log this practice"}</button>
     <p class="error log-error" role="alert"></p>
-    <p class="note" style="margin-bottom:0">Saves the practice name, practice date, log time and optional check-in. Only in this browser.</p>`;
+    <p class="note" style="margin-bottom:0"><strong>Simulated entry.</strong> Use imaginary practice attempts and check-ins only. Saves the practice name, practice date, log time and optional check-in. Only in this browser.</p>`;
   el.querySelectorAll("[data-group]").forEach(g => g.addEventListener("click", ev => {
     const b = ev.target.closest(".choice"); if (!b) return;
     const undo = g.dataset.group === "check" && b.getAttribute("aria-pressed") === "true";   // tap again to clear
@@ -89,7 +89,7 @@ function drawLogBox(el, p, askDay) {
     }
     const n = practiceLog.all().filter(x => x.practiceId === p.id).length;
     el.innerHTML = `
-      <div role="status" tabindex="-1" class="feedback log-done"><p style="margin:0"><strong>Practice logged</strong><br>${pEsc(dayLabel(e.day))}<br>${pEsc(entryTime(e))}${e.checkIn ? ` · Check-in: ${pEsc(e.checkIn)}` : ""}</p>
+      <div role="status" tabindex="-1" class="feedback log-done"><p style="margin:0"><strong>Practice logged</strong><br><span class="note">Simulated entry</span><br>${pEsc(dayLabel(e.day))}<br>${pEsc(entryTime(e))}${e.checkIn ? ` · Check-in: ${pEsc(e.checkIn)}` : ""}</p>
         <p class="note" style="margin:6px 0 0">${n === 1 ? "This is your first entry" : `You now have ${n} entries`} for this practice.</p></div>
       <a class="btn" href="#/progress">View Progress</a>
       ${askDay ? `<button type="button" class="btn btn-secondary log-more">Log another attempt</button>` : ""}`;
@@ -105,7 +105,7 @@ function drawLogBox(el, p, askDay) {
 // ---------- Progress ----------
 function progressScreen() {
   return `<p class="step-tag">Reflect · Grow</p><h1>Progress</h1>
-    <p class="lead">Your demo practice history, grouped by the date you tried each practice.</p><div id="log-view"></div>`;
+    <p class="lead">Your simulated practice history, grouped by the example practice date.</p><div id="log-view"></div>`;
 }
 
 // Second tap confirms, so nothing is deleted by accident.
@@ -143,7 +143,7 @@ function drawProgress(msg = "") {
         return `<section class="log-day" aria-labelledby="log-day-${pEsc(d)}">
           <header class="log-day-heading"><h2 id="log-day-${pEsc(d)}"><time datetime="${pEsc(d)}">${pEsc(dayLabel(d))}</time></h2>
           <span class="note">${countLabel(rows.length, "entry", "entries")}</span></header>
-          <ul class="log-list">${rows.map(e => `<li class="log-item"><div class="log-detail"><strong>${pEsc(e.name)}</strong>
+          <ul class="log-list">${rows.map(e => `<li class="log-item"><div class="log-detail"><strong>${pEsc(e.name)}</strong><span class="entry-label">Simulated entry</span>
             <time class="menu-desc" datetime="${pEsc(e.at)}">${pEsc(entryTime(e))}</time>
             ${e.checkIn ? `<span class="menu-desc">Check-in: ${pEsc(e.checkIn)}</span>` : ""}</div>
             <button type="button" class="link-btn" data-del="${pEsc(e.id)}" aria-label="Delete entry for ${pEsc(e.name)}, ${pEsc(dayLabel(e.day))}, ${pEsc(entryTime(e))}">Delete</button></li>`).join("")}</ul>
@@ -154,7 +154,7 @@ function drawProgress(msg = "") {
     <a class="btn" href="#/activities">Explore example journeys</a>
     <a class="btn btn-secondary" href="#/practices">Browse practices</a>
     ${available && list.length ? `<button type="button" class="btn btn-danger" id="log-clear">Delete all entries</button>` : ""}
-    <p class="note log-privacy">Demo entries stay in this browser; no account or server is used. Leave demo or delete entries to clear them. This is a record of what you tried, not a score.</p>`;
+    <p class="note log-privacy">Simulated demo entries stay in this browser; no account or server is used. Leave demo or delete entries to clear them. This is a demonstration of practice tracking, not a score, health record or proof of real behaviour.</p>`;
   const failed = "This browser didn't save that change.";
   const update = text => { drawProgress(text); box.querySelector(".log-msg").focus({ preventScroll: true }); };
   box.querySelectorAll("[data-del]").forEach(b => confirmTap(b, "Confirm delete", () => update(practiceLog.remove(b.dataset.del) ? "Entry deleted." : failed)));

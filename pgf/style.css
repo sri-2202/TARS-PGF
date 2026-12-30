@@ -345,3 +345,29 @@ details.more summary { min-height: 44px; display: flex; align-items: center; fon
   .log-item { gap: 8px; padding: 10px; }
   .progress-summary { padding: 12px; }
 }
+
+/* Task 5, Subtask 4 – scope, legible navigation and admin error actions. */
+.demo-scope {
+  margin: 0 0 14px;
+  padding: 9px 12px;
+  background: #eef3f9;
+  border-left: 3px solid var(--brand);
+  border-radius: 5px;
+  color: var(--brand);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.scope-footer { font-weight: 600; }
+.entry-label { display: block; color: #4b2a87; font-size: 0.875rem; font-weight: 600; }
+.main-nav { gap: 3px 6px; padding: 3px 6px; }
+.main-nav a { padding: 4px 6px; min-height: 44px; border-radius: 4px 4px 0 0; }
+.main-nav a[aria-current="page"] { background: #eef3f9; }
+@media (max-width: 27rem) {
+  .main-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.error-jump {
+  display: inline-block; min-height: 44px; max-width: 100%; padding: 4px 0;
+  background: none; border: 0; text-align: left; color: #b3261e;
+  font: inherit; font-weight: 600; text-decoration: underline;
+  overflow-wrap: anywhere; cursor: pointer;
+}

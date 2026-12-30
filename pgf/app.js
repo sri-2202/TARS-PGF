@@ -8,6 +8,8 @@
 // Nothing is sent anywhere.
 const NICK_MAX = 20;
 const DEFAULT_NICK = "Guest";
+// Scope is shared by the participant and admin screens.
+const DEMO_SCOPE = "Self-discovery demo only — not therapy, treatment or medical advice.";
 
 const session = {
   nickname: null,
@@ -79,20 +81,21 @@ function homeScreen() {
   return `
     <h1>Turn what you know into what you do</h1>
     <p class="lead">Most of us know what is good for us. The hard part is the moment we planned to act.</p>
+    <p class="demo-scope">${DEMO_SCOPE} All examples are simulated.</p>
 
     <section class="card" aria-labelledby="how">
       <h2 id="how" style="margin-top:0">How it works</h2>
       <ol class="steps">
         <li><strong>Learn</strong> why plans slip</li>
         <li><strong>Experience</strong> a short activity</li>
-        <li><strong>Reflect</strong> on a real moment</li>
+        <li><strong>Reflect</strong> on a fictional moment</li>
         <li><strong>Apply</strong> one if-then plan</li>
         <li><strong>Grow</strong> by checking in each week</li>
       </ol>
     </section>
 
     <section class="card" aria-labelledby="example">
-      <h2 id="example" style="margin-top:0">An if-then plan</h2>
+      <h2 id="example" style="margin-top:0">A simulated if-then plan</h2>
       <p style="margin:0">"If it is 11 pm, then I put my phone outside the room."</p>
     </section>
 
@@ -104,7 +107,8 @@ function signInScreen() {
   return `
     <p class="badge">Demo</p>
     <h1>Enter the demo</h1>
-    <p class="lead">Type a nickname so the app can greet you, or leave it empty to enter as Guest. </p>
+    <p class="lead">Use a made-up nickname or enter as Guest.</p>
+    <p class="demo-scope">${DEMO_SCOPE}</p>
 
     <form id="signin" class="card" novalidate>
       <label for="nick" class="label">Nickname <span class="optional">(optional)</span></label>
@@ -112,7 +116,7 @@ function signInScreen() {
              maxlength="${NICK_MAX}" autocomplete="off" autocapitalize="words"
              spellcheck="false" enterkeyhint="go"
              aria-describedby="nick-help">
-      <p id="nick-help" class="note">Any made-up name works. Please don't use your real full name.</p>
+      <p id="nick-help" class="note">Fictional names only. Do not enter real personal or sensitive information.</p>
       <button type="submit" class="btn">Enter the demo</button>
       <button type="button" id="guest" class="btn btn-secondary">Skip – continue as Guest</button>
     </form>
@@ -122,7 +126,7 @@ function signInScreen() {
       <ul class="steps">
         <li>Your nickname and activity choices, until you close this tab.</li>
         <li>Practices you choose to log: the name, the time and an optional answer like "Okay". These stay in this browser until you delete them.</li>
-        <li>"Leave demo" clears everything. Nothing is sent anywhere.</li>
+        <li>"Leave demo" clears your nickname, choices and practice logs. Team content edits are separate. Nothing is sent anywhere.</li>
         <li>No email, phone number, password or health details are asked for.</li>
       </ul>
     </section>
@@ -137,12 +141,12 @@ function profileScreen() {
   return `
     <p class="badge">Demo profile</p>
     <h1>Hi, ${nick}</h1>
-    <p class="lead">This is your demo profile. Nothing here is a real account.</p>
+    <p class="lead">This is your simulated demo profile. Nothing here is a real account.</p>
 
     <section class="card" aria-labelledby="me">
       <h2 id="me" style="margin-top:0">Your profile</h2>
       <dl class="facts">
-        <dt>Nickname</dt><dd>${nick}</dd>
+        <dt>Demo nickname</dt><dd>${nick}</dd>
         <dt>Account type</dt><dd>Demo (no real account)</dd>
         <dt>Practice log entries</dt><dd>${log.available ? log.entries.length : "Unavailable"}</dd>
       </dl>
